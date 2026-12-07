@@ -7,8 +7,7 @@ SupplierRobo is an AI-powered Supply Chain Management Assistant built using Retr
 The chatbot uses supplier-level documents generated through Python preprocessing and a Dify Knowledge Base to provide relevant, context-aware answers.
 
 ## Public Chatbot
-
-[Chat with SupplierRobo](https://udify.app/agent/UsLvAgpTq6RAQSog)
+(https://udify.app/agent/hda8F78gC8Zf8e9Z)
 
 ## Technology Stack
 
