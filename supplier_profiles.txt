@@ -1,0 +1,4741 @@
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ABBOTT LABORATORIES (PUERTO RICO)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Guyana
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP
+Manufacturing Sites: ABBVIE Ludwigshafen Germany
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult
+Products: Lopinavir/Ritonavir 200/50mg [Aluvia], tablets, 120 Tabs
+Brands: Aluvia
+Molecule/Test Types: Lopinavir/Ritonavir
+Dosages: 200/50mg
+Dosage Forms: Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 2733
+Total Order Value (USD): 224625.27
+Average Pack Price: 82.19
+Average Unit Price: 0.68
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 314.0
+Average Freight Cost (USD): 314.0
+Total Insurance Cost (USD): 440.27
+Average Weight (KG): 589.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2009-07-15 00:00:00
+Latest Purchase Order Date: 2009-07-15 00:00:00
+First Delivery Date: 2009-08-07 00:00:00
+Latest Delivery Date: 2009-08-07 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ABBOTT LOGISTICS B.V.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Guatemala
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP
+Manufacturing Sites: ABBVIE Ludwigshafen Germany
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult
+Products: Lopinavir/Ritonavir 200/50mg [Aluvia], tablets, 120 Tabs
+Brands: Aluvia
+Molecule/Test Types: Lopinavir/Ritonavir
+Dosages: 200/50mg
+Dosage Forms: Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 2426
+Total Order Value (USD): 203371.58
+Average Pack Price: 83.83
+Average Unit Price: 0.7
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 335.56
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2011-02-02 00:00:00
+Latest Purchase Order Date: 2011-02-02 00:00:00
+First Delivery Date: 2011-03-08 00:00:00
+Latest Delivery Date: 2011-03-08 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Angola, Burkina Faso, Cameroon, Congo, DRC, Cote dIvoire, Ethiopia, Ghana, Guyana, Haiti, Mozambique, Nigeria, Rwanda, Tanzania, Uganda, Vietnam, Zambia, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, EXW, FCA
+Manufacturing Sites: ABBSP, ABBVIE (Abbott) France, ABBVIE (Abbott) Logis. UK, ABBVIE (Abbott) St. P'burg USA, ABBVIE Ludwigshafen Germany
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Lopinavir/Ritonavir 100/25mg [Aluvia], tablets, 60 Tabs, Lopinavir/Ritonavir 133.3/33.3mg [Kaletra], capsules, cool, 2 x 90 Caps, Lopinavir/Ritonavir 200/50mg [Aluvia], tablets, 120 Tabs, Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle 5 x 60 ml, Ritonavir 100mg [Norvir], capsules, cool, 4 x 84 Caps, Ritonavir 100mg [Norvir], film coated tablets, 30 Tabs, Ritonavir 100mg [Norvir], film coated tablets, 60 Tabs
+Brands: Aluvia, Generic, Kaletra, Norvir
+Molecule/Test Types: Lopinavir/Ritonavir, Ritonavir
+Dosages: 100/25mg, 100mg, 133.3/33.3mg, 200/50mg, 80/20mg/ml
+Dosage Forms: Capsule, Oral solution, Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 302
+Total Products: 7
+Total Quantity Ordered: 874072
+Total Order Value (USD): 29448061.22
+Average Pack Price: 39.3
+Average Unit Price: 0.29
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Ocean
+Total Freight Cost (USD): 1953114.7
+Average Freight Cost (USD): 6361.94
+Total Insurance Cost (USD): 46130.25
+Average Weight (KG): 770.55
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.29
+On-Time Deliveries: 343
+Delayed Deliveries: 4
+On-Time Delivery Rate (%): 98.85
+Delivery Records Analyzed: 347
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-11-13 00:00:00
+Latest Purchase Order Date: 2015-07-10 00:00:00
+First Delivery Date: 2006-09-15 00:00:00
+Latest Delivery Date: 2015-09-14 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 347
+Unique Purchase Orders: 302
+Unique Shipment Numbers: 335
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ABBVIE, SRL (FORMALLY ABBOTT LABORATORIES INTERNATIONAL CO.)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Dominican Republic
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP, EXW
+Manufacturing Sites: ABBVIE (Abbott) St. P'burg USA, ABBVIE Labs North Chicago US
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle, 160 ml, Ritonavir 100mg [Norvir], capsules, cool, 2 x 84 Caps
+Brands: Kaletra, Norvir
+Molecule/Test Types: Lopinavir/Ritonavir, Ritonavir
+Dosages: 100mg, 80/20mg/ml
+Dosage Forms: Capsule, Oral solution
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 3
+Total Products: 2
+Total Quantity Ordered: 4970
+Total Order Value (USD): 205850.8
+Average Pack Price: 116.11
+Average Unit Price: 0.7
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Truck
+Total Freight Cost (USD): 666.66
+Average Freight Cost (USD): 666.66
+Total Insurance Cost (USD): 276.58
+Average Weight (KG): 268.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 4
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 4
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2010-09-02 00:00:00
+Latest Purchase Order Date: 2014-06-23 00:00:00
+First Delivery Date: 2010-10-22 00:00:00
+Latest Delivery Date: 2014-01-14 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 4
+Unique Purchase Orders: 3
+Unique Shipment Numbers: 4
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ACCESS BIO, INC.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Haiti
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Access BIO, L.C.
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: MRDT
+Product Subclassifications: Malaria
+Products: Malaria, Antigen P.f., HRP2 CareStart Kit, 60 Tests
+Brands: CareStart
+Molecule/Test Types: Malaria, Antigen P.f., HRP2 CareStart Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 2159
+Total Order Value (USD): 50520.6
+Average Pack Price: 23.4
+Average Unit Price: 0.39
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 5642.36
+Average Freight Cost (USD): 5642.36
+Total Insurance Cost (USD): 70.83
+Average Weight (KG): 5.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2011-12-29 00:00:00
+Latest Purchase Order Date: 2011-12-29 00:00:00
+First Delivery Date: 2012-02-14 00:00:00
+Latest Delivery Date: 2012-02-14 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ACCOUN NIGERIA LIMITED
+
+BASIC INFORMATION
+--------------------------------
+Countries: Nigeria
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, DDU
+Manufacturing Sites: ABBVIE (Abbott) Japan Co. Ltd., ABBVIE GmbH & Co.KG Wiesbaden
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Determine Complete HIV Kit, 100 Tests
+Brands: Determine
+Molecule/Test Types: HIV 1/2, Determine Complete HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 3
+Total Products: 1
+Total Quantity Ordered: 2500
+Total Order Value (USD): 220000.0
+Average Pack Price: 93.33
+Average Unit Price: 0.93
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: N/A
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 256.0
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -41.0
+On-Time Deliveries: 3
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 3
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: NaT
+Latest Purchase Order Date: NaT
+First Delivery Date: 2006-07-21 00:00:00
+Latest Delivery Date: 2007-05-07 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 3
+Unique Purchase Orders: 3
+Unique Shipment Numbers: 3
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ACOUNS NIGERIA LTD
+
+BASIC INFORMATION
+--------------------------------
+Countries: Nigeria
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: Alere Medical Co., Ltd.
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Determine HIV Kit, without Lancets, 100 Tests
+Brands: Determine
+Molecule/Test Types: HIV 1/2, Determine HIV Kit, without Lancets
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 6107
+Total Order Value (USD): 407642.25
+Average Pack Price: 66.75
+Average Unit Price: 0.67
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 479.79
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2015-05-22 00:00:00
+Latest Purchase Order Date: 2015-05-22 00:00:00
+First Delivery Date: 2015-05-25 00:00:00
+Latest Delivery Date: 2015-05-25 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ACTION MEDEOR E.V.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Congo, DRC
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Micro Labs, Hosur, India
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ANTM
+Product Subclassifications: Malaria
+Products: Sulfadoxine/Pyrimethamine 500/25mg, tablets, 1000 Tabs
+Brands: Generic
+Molecule/Test Types: Sulfadoxine/Pyrimethamine
+Dosages: 500/25mg
+Dosage Forms: Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 415
+Total Order Value (USD): 10026.4
+Average Pack Price: 24.16
+Average Unit Price: 0.02
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 1731.89
+Average Freight Cost (USD): 1731.89
+Total Insurance Cost (USD): 12.4
+Average Weight (KG): 329.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2012-12-07 00:00:00
+Latest Purchase Order Date: 2012-12-07 00:00:00
+First Delivery Date: 2013-04-30 00:00:00
+Latest Delivery Date: 2013-04-30 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: AHN (PTY) LTD (AKA UCB (S.A.)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Botswana
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: Pacific Biotech, Thailand
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, OraQuick Advance HIV Rapid Antibody Kit, 100 Tests
+Brands: OraQuick
+Molecule/Test Types: HIV 1/2, OraQuick Advance HIV Rapid Antibody Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 5
+Total Order Value (USD): 3500.0
+Average Pack Price: 700.0
+Average Unit Price: 7.0
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Truck
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 6.86
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-10-21 00:00:00
+Latest Purchase Order Date: 2008-10-21 00:00:00
+First Delivery Date: 2008-11-12 00:00:00
+Latest Delivery Date: 2008-11-12 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: AMSTELFARMA B.V.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Afghanistan, Congo, DRC, Haiti
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Medochemie Factory A, CY, Medopharm Malur Factory, INDIA, Micro Labs, Hosur, India
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ANTM
+Product Subclassifications: Malaria
+Products: Chloroquine 150mg base (as phosphate), tablets, 1000 Tabs, Mefloquine 250mg (as hydrochloride), tablets, 100 Tabs, Sulfadoxine/Pyrimethamine 500/25mg, tablets, 1000 Tabs
+Brands: Generic
+Molecule/Test Types: Chloroquine base (as phosphate), Mefloquine (as hydrochloride), Sulfadoxine/Pyrimethamine
+Dosages: 150mg, 250mg, 500/25mg
+Dosage Forms: Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 5
+Total Products: 3
+Total Quantity Ordered: 5388
+Total Order Value (USD): 98016.1
+Average Pack Price: 35.48
+Average Unit Price: 0.15
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 24810.04
+Average Freight Cost (USD): 4962.01
+Total Insurance Cost (USD): 123.28
+Average Weight (KG): 616.8
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 7
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 7
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2011-12-30 00:00:00
+Latest Purchase Order Date: 2015-02-12 00:00:00
+First Delivery Date: 2012-01-18 00:00:00
+Latest Delivery Date: 2015-08-18 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 7
+Unique Purchase Orders: 5
+Unique Shipment Numbers: 5
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ASPEN PHARMACARE
+
+BASIC INFORMATION
+--------------------------------
+Countries: Ethiopia, Mozambique, Rwanda, South Africa, Uganda
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, DAP, DDP, DDU, EXW
+Manufacturing Sites: Aspen-OSD, Port Elizabeth, SA, GSK Mississauga (Canada), Janssen-Cilag, Latina, IT
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Abacavir 20mg/ml [Ziagen], oral solution, Bottle, 240 ml, Darunavir 300mg [Prezista], tablets, 120 Tabs, Etravirine 100mg [Intelence], tablets, 120 Tabs, Lamivudine/Zidovudine+Nevirapine 150/300+200mg, tablets, co-blister, 60+60 Tabs, Tenofovir Disoproxil Fumarate 300mg [Viread], tablets, 30 Tabs
+Brands: Generic, Intelence, Prezista, Viread, Ziagen
+Molecule/Test Types: Abacavir, Darunavir, Etravirine, Lamivudine/Zidovudine+Nevirapine, Tenofovir Disoproxil Fumarate
+Dosages: 100mg, 150/300+200mg, 20mg/ml, 300mg
+Dosage Forms: Oral solution, Tablet, Tablet - FDC + co-blister
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 32
+Total Products: 5
+Total Quantity Ordered: 212006
+Total Order Value (USD): 3164725.01
+Average Pack Price: 55.97
+Average Unit Price: 0.48
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 60494.08
+Average Freight Cost (USD): 1890.44
+Total Insurance Cost (USD): 6261.05
+Average Weight (KG): 96.38
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.88
+On-Time Deliveries: 40
+Delayed Deliveries: 1
+On-Time Delivery Rate (%): 97.56
+Delivery Records Analyzed: 41
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2007-11-12 00:00:00
+Latest Purchase Order Date: 2014-07-09 00:00:00
+First Delivery Date: 2006-12-22 00:00:00
+Latest Delivery Date: 2014-09-12 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 41
+Unique Purchase Orders: 32
+Unique Shipment Numbers: 35
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: AUROBINDO PHARAM (SOUTH AFRICA)
+
+BASIC INFORMATION
+--------------------------------
+Countries: South Africa
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: Aurobindo Unit III, India
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Pediatric
+Products: Lamivudine 10mg/ml, oral solution w/syringe, Bottle, 240 ml
+Brands: Generic
+Molecule/Test Types: Lamivudine
+Dosages: 10mg/ml
+Dosage Forms: Oral solution
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 16500
+Total Order Value (USD): 50631.92
+Average Pack Price: 3.07
+Average Unit Price: 0.01
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Truck
+Total Freight Cost (USD): 3908.56
+Average Freight Cost (USD): 3908.56
+Total Insurance Cost (USD): 109.16
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2010-04-23 00:00:00
+Latest Purchase Order Date: 2010-04-23 00:00:00
+First Delivery Date: 2010-04-29 00:00:00
+Latest Delivery Date: 2010-04-29 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: Abbott GmbH & Co. KG
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cote dIvoire, Ethiopia, Guyana, Haiti, Mozambique, Nigeria, Zambia
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW, FCA
+Manufacturing Sites: ABBVIE GmbH & Co.KG Wiesbaden
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Determine Complete HIV Kit, 100 Tests
+Brands: Determine
+Molecule/Test Types: HIV 1/2, Determine Complete HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 20
+Total Products: 1
+Total Quantity Ordered: 29280
+Total Order Value (USD): 2342400.0
+Average Pack Price: 80.0
+Average Unit Price: 0.8
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 84967.72
+Average Freight Cost (USD): 4248.39
+Total Insurance Cost (USD): 1372.8
+Average Weight (KG): 70062.3
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 2.29
+On-Time Deliveries: 20
+Delayed Deliveries: 1
+On-Time Delivery Rate (%): 95.24
+Delivery Records Analyzed: 21
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-12-14 00:00:00
+Latest Purchase Order Date: 2008-08-29 00:00:00
+First Delivery Date: 2006-08-27 00:00:00
+Latest Delivery Date: 2009-02-17 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 21
+Unique Purchase Orders: 20
+Unique Shipment Numbers: 21
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: Aurobindo Pharma Limited
+
+BASIC INFORMATION
+--------------------------------
+Countries: Angola, Cameroon, Congo, DRC, Cote dIvoire, Dominican Republic, Ethiopia, Ghana, Guyana, Haiti, Mozambique, Namibia, Nigeria, Rwanda, South Africa, South Sudan, Swaziland, Tanzania, Uganda, Vietnam, Zambia, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, DDP, EXW
+Manufacturing Sites: Aurobindo Unit III, India, Aurobindo Unit VII, IN
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Abacavir 20mg/ml, oral solution w/syringe, Bottle, 240 ml, Abacavir 20mg/ml, oral solution, Bottle, 240 ml, Abacavir 300mg, tablets, 60 Tabs, Abacavir/Lamivudine 60/30mg, tablets, 60 Tabs, Abacavir/Lamivudine 600/300mg, scored tablets, 30 Tabs, Abacavir/Lamivudine 600/300mg, tablets, 30 Tabs, Didanosine 100mg, chewable/dispersible tablets, 60 Tabs, Didanosine 125mg, delayed-release capsules, 30 Caps, Didanosine 200mg, chewable/dispersible tablets, 60 Tabs, Didanosine 200mg, delayed-release capsules, 30 Caps, Didanosine 250mg, delayed-release capsules, 30 Caps, Didanosine 400mg, delayed-release capsules, 30 Caps, Efavirenz 200mg, capsule, 90 Caps, Efavirenz 50mg, capsule, 30 Caps, Efavirenz 600mg, tablets, 30 Tabs, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg, tablets, 30 Tabs, Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate 600/300/300mg, tablets, 30 Tabs, Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg, tablets, 30 Tabs, Lamivudine 10mg/ml, oral solution w/syringe, Bottle, 240 ml, Lamivudine 10mg/ml, oral solution, Bottle, 240 ml, Lamivudine 150mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs, Lamivudine/Tenofovir Disoproxil Fumarate 300/300mg, tablets, 30 Tabs, Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs, Lamivudine/Zidovudine+Efavirenz 150/300mg+600mg, tablets, co-blister 60+30 Tabs, Lopinavir/Ritonavir 100/25mg, tablets, 60 Tabs, Lopinavir/Ritonavir 200/50mg, tablets, 120 Tabs, Nevirapine 10mg/ml, oral suspension w/syringe, Bottle, 100 ml, Nevirapine 10mg/ml, oral suspension w/syringe, Bottle, 240 ml, Nevirapine 10mg/ml, oral suspension, Bottle, 240 ml, Nevirapine 200mg, tablets, 60 Tabs, Nevirapine 50mg, dispersible tablets (tablets for oral suspension), 30 Tabs, Stavudine 15mg, capsules, 60 Caps, Stavudine 1mg/ml, powder for oral solution w/syringe, 200 ml, Stavudine 1mg/ml, powder for oral solution, 200 ml, Stavudine 20mg, capsules, 60 Caps, Stavudine 30mg, capsules, 60 Caps, Stavudine 40mg, capsules, 60 Caps, Tenofovir Disoproxil Fumarate 300mg, tablets, 30 Tabs, Zidovudine 100mg, capsules, 100 Caps, Zidovudine 10mg/ml, oral solution w/syringe, Bottle, 240 ml, Zidovudine 10mg/ml, oral solution, Bottle, 240 ml, Zidovudine 300mg, tablets, 60 Tabs
+Brands: Generic
+Molecule/Test Types: Abacavir, Abacavir/Lamivudine, Didanosine, Efavirenz, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate, Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate, Emtricitabine/Tenofovir Disoproxil Fumarate, Lamivudine, Lamivudine/Nevirapine/Zidovudine, Lamivudine/Tenofovir Disoproxil Fumarate, Lamivudine/Zidovudine, Lamivudine/Zidovudine+Efavirenz, Lopinavir/Ritonavir, Nevirapine, Stavudine, Tenofovir Disoproxil Fumarate, Zidovudine
+Dosages: 100/25mg, 100mg, 10mg/ml, 125mg, 150/300/200mg, 150/300mg, 150/300mg+600mg, 150mg, 15mg, 1mg/ml, 200/300mg, 200/50mg, 200mg, 20mg, 20mg/ml, 250mg, 300/300mg, 300mg, 30mg, 400mg, 40mg, 50mg, 60/30mg, 600/200/300mg, 600/300/300mg, 600/300mg, 600mg
+Dosage Forms: Capsule, Chewable/dispersible tablet, Delayed-release capsules, Oral solution, Oral suspension, Powder for oral solution, Tablet, Tablet - FDC, Tablet - FDC + co-blister
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 337
+Total Products: 43
+Total Quantity Ordered: 16995950
+Total Order Value (USD): 91383710.67
+Average Pack Price: 6.81
+Average Unit Price: 0.14
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Air Charter, Ocean
+Total Freight Cost (USD): 4950613.5
+Average Freight Cost (USD): 9842.17
+Total Insurance Cost (USD): 152030.99
+Average Weight (KG): 3325.81
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 4.41
+On-Time Deliveries: 574
+Delayed Deliveries: 94
+On-Time Delivery Rate (%): 85.93
+Delivery Records Analyzed: 668
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-11-14 00:00:00
+Latest Purchase Order Date: 2015-06-02 00:00:00
+First Delivery Date: 2006-08-11 00:00:00
+Latest Delivery Date: 2015-09-07 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 668
+Unique Purchase Orders: 337
+Unique Shipment Numbers: 541
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: B&C GROUP S.A.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Mozambique, Uganda
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Janssen-Cilag, Latina, IT
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult
+Products: Darunavir 600mg [Prezista], tablets, 60 Tabs, Etravirine 100mg [Intelence], tablets, 120 Tabs
+Brands: Intelence, Prezista
+Molecule/Test Types: Darunavir, Etravirine
+Dosages: 100mg, 600mg
+Dosage Forms: Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 2
+Total Products: 2
+Total Quantity Ordered: 582
+Total Order Value (USD): 23400.0
+Average Pack Price: 51.3
+Average Unit Price: 0.7
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 1200.58
+Average Freight Cost (USD): 600.29
+Total Insurance Cost (USD): 24.06
+Average Weight (KG): 66.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 2
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 2
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2014-02-04 00:00:00
+Latest Purchase Order Date: 2014-03-14 00:00:00
+First Delivery Date: 2014-07-16 00:00:00
+Latest Delivery Date: 2014-10-01 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 2
+Unique Purchase Orders: 2
+Unique Shipment Numbers: 2
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: BIO-RAD LABORATORIES (FRANCE)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cote dIvoire, Mozambique, Nigeria, Uganda
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW, FCA
+Manufacturing Sites: Bio-Rad Laboratories
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: #108853** HIV, Genie II HIV-1/HIV-2 Kit, 40 Tests, HIV 1/2, Genie III Kit, 50 Tests, HIV, Multispot HIV-1/HIV-2 Rapid Test Kit, 50 Tests
+Brands: Genie, Multispot
+Molecule/Test Types: HIV 1/2, Genie III Kit, HIV, Genie II HIV-1/HIV-2 Kit, HIV, Multispot HIV-1/HIV-2 Rapid Test Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 27
+Total Products: 3
+Total Quantity Ordered: 12028
+Total Order Value (USD): 1493378.5
+Average Pack Price: 299.82
+Average Unit Price: 6.25
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 181319.69
+Average Freight Cost (USD): 7252.79
+Total Insurance Cost (USD): 2271.58
+Average Weight (KG): 480.68
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 2.11
+On-Time Deliveries: 24
+Delayed Deliveries: 4
+On-Time Delivery Rate (%): 85.71
+Delivery Records Analyzed: 28
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-04-19 00:00:00
+Latest Purchase Order Date: 2014-12-08 00:00:00
+First Delivery Date: 2006-06-27 00:00:00
+Latest Delivery Date: 2015-04-17 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 28
+Unique Purchase Orders: 27
+Unique Shipment Numbers: 28
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: BIO-RAD LABORATORIES PTY LTD. (SOUTH AFRICA)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Nigeria
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP
+Manufacturing Sites: Bio-Rad Laboratories
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 2, New LAV Blot 2 HIV Kit, 18 Tests
+Brands: LAV
+Molecule/Test Types: HIV 2, New LAV Blot 2 HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 1
+Total Order Value (USD): 750.29
+Average Pack Price: 750.29
+Average Unit Price: 41.68
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 1.47
+Average Weight (KG): 18.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2009-08-05 00:00:00
+Latest Purchase Order Date: 2009-08-05 00:00:00
+First Delivery Date: 2009-09-23 00:00:00
+Latest Delivery Date: 2009-09-23 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: BIOLYTICAL LABORATORIES INC.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Kenya, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIF, CIP, EXW
+Manufacturing Sites: bioLytical Laboratories
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: #109440**HIV 1/2, INSTI HIV Antibody Individual POC, 1 Test, HIV 1/2, INSTI HIV 1/2 Antibody Kit, 48 Tests, HIV 1/2, INSTI HIV Antibody Individual POC, 1 Test
+Brands: INSTi
+Molecule/Test Types: HIV 1/2, INSTI HIV 1/2 Antibody Kit, HIV 1/2, INSTI HIV Antibody Individual POC, 1 Test
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 5
+Total Products: 3
+Total Quantity Ordered: 28857
+Total Order Value (USD): 81224.4
+Average Pack Price: 18.8
+Average Unit Price: 2.54
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 10284.91
+Average Freight Cost (USD): 3428.3
+Total Insurance Cost (USD): 134.25
+Average Weight (KG): 346.67
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 5
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 5
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-10-10 00:00:00
+Latest Purchase Order Date: 2012-07-11 00:00:00
+First Delivery Date: 2008-11-15 00:00:00
+Latest Delivery Date: 2012-10-10 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 5
+Unique Purchase Orders: 5
+Unique Shipment Numbers: 5
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: BRISTOL-MYERS SQUIBB
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cote dIvoire, Haiti, Nigeria, Rwanda, Tanzania, Uganda, Vietnam, Zambia, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, FCA
+Manufacturing Sites: BMS Meymac, France, Bristol-Myers Squibb Anagni IT
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: #102198**Didanosine 200mg [Videx], tablets, 60 Tabs, Didanosine 100mg [Videx],chewable tablets, 60 Tabs, Didanosine 25mg [Videx], chewable tablets, 60 Tabs, Didanosine 2g [Videx], powder for oral solution 10mg/ml, reconstitute to 200 ml, Didanosine 50mg [Videx], chewable tablets, 60 Tabs, Didanosine EC 250mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps, Didanosine EC 400mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps, Stavudine 20mg [Zerit], capsules, 60 Caps
+Brands: Videx, Videx EC, Zerit
+Molecule/Test Types: Didanosine, Didanosine EC, Stavudine
+Dosages: 100mg, 200mg, 20mg, 250mg, 25mg, 2g, 400mg, 50mg
+Dosage Forms: Capsule, Chewable/dispersible tablet, Delayed-release capsules - blister, Powder for oral solution, Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 55
+Total Products: 8
+Total Quantity Ordered: 116149
+Total Order Value (USD): 1971067.13
+Average Pack Price: 12.5
+Average Unit Price: 0.28
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 40496.49
+Average Freight Cost (USD): 1191.07
+Total Insurance Cost (USD): 3475.97
+Average Weight (KG): 386.37
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 67
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 67
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2007-01-10 00:00:00
+Latest Purchase Order Date: 2013-02-11 00:00:00
+First Delivery Date: 2006-11-16 00:00:00
+Latest Delivery Date: 2013-09-03 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 67
+Unique Purchase Orders: 55
+Unique Shipment Numbers: 55
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: BUNDI INTERNATIONAL DIAGNOSTICS LTD
+
+BASIC INFORMATION
+--------------------------------
+Countries: Nigeria
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: BUNDI INTERNATIONAL DIAGNOSTICS LTD, Not Applicable
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Bundi Rapid HIV Kit, 25 Tests
+Brands: Bundi
+Molecule/Test Types: HIV 1/2, Bundi Rapid HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 2
+Total Products: 1
+Total Quantity Ordered: 1969
+Total Order Value (USD): 73837.5
+Average Pack Price: 37.5
+Average Unit Price: 37.5
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 136.62
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 2
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 2
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2007-12-20 00:00:00
+Latest Purchase Order Date: 2008-08-20 00:00:00
+First Delivery Date: 2008-01-24 00:00:00
+Latest Delivery Date: 2008-08-27 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 2
+Unique Purchase Orders: 2
+Unique Shipment Numbers: 2
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: CENTRAL PHARMACEUTICAL COMPANY NO. 1
+
+BASIC INFORMATION
+--------------------------------
+Countries: Vietnam
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDU
+Manufacturing Sites: Gilead(Nycomed) Oranienburg DE
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult
+Products: Tenofovir Disoproxil Fumarate 300mg [Viread], tablets, 30 Tabs
+Brands: Viread
+Molecule/Test Types: Tenofovir Disoproxil Fumarate
+Dosages: 300mg
+Dosage Forms: Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 1968
+Total Order Value (USD): 40717.92
+Average Pack Price: 20.69
+Average Unit Price: 0.69
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Truck
+Total Freight Cost (USD): 1401.49
+Average Freight Cost (USD): 1401.49
+Total Insurance Cost (USD): 65.15
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -26.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-03-21 00:00:00
+Latest Purchase Order Date: 2008-03-21 00:00:00
+First Delivery Date: 2008-04-16 00:00:00
+Latest Delivery Date: 2008-04-16 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: CHEMBIO DIAGNOSTIC SYSTEMS, INC.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Burundi, Cote dIvoire, Ethiopia, Guyana, Nigeria, Uganda
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Chembio Diagnostics Sys. Inc.
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test, HIV test - Ancillary
+Products: HIV 1/2, Stat-Pak Buffer Only, 20 Tests, HIV 1/2, Stat-Pak Dipstick Assay Kit, 30 Tests, HIV 1/2, Stat-Pak HIV, Kit, 20 Tests
+Brands: Stat-Pak
+Molecule/Test Types: HIV 1/2, Stat-Pak Buffer Only, HIV 1/2, Stat-Pak Dipstick Assay Kit, HIV 1/2, Stat-Pak HIV, Kit
+Dosages: N/A
+Dosage Forms: Test kit, Test kit - Ancillary
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 96
+Total Products: 3
+Total Quantity Ordered: 306849
+Total Order Value (USD): 8520709.6
+Average Pack Price: 27.91
+Average Unit Price: 1.38
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 707369.44
+Average Freight Cost (USD): 6867.66
+Total Insurance Cost (USD): 12672.07
+Average Weight (KG): 901.25
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -4.12
+On-Time Deliveries: 108
+Delayed Deliveries: 1
+On-Time Delivery Rate (%): 99.08
+Delivery Records Analyzed: 109
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2007-03-01 00:00:00
+Latest Purchase Order Date: 2015-05-26 00:00:00
+First Delivery Date: 2007-03-05 00:00:00
+Latest Delivery Date: 2015-08-07 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 109
+Unique Purchase Orders: 96
+Unique Shipment Numbers: 109
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: CIPLA LIMITED
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cameroon, Congo, DRC, Cote dIvoire, Ghana, Guyana, Haiti, Namibia, Nigeria, Rwanda, South Africa, South Sudan, Tanzania, Uganda, Vietnam, Zambia, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, DDP, EXW
+Manufacturing Sites: Cipla Ltd A-42 MIDC Mahar. IN, Cipla, Goa, India, Cipla, Kurkumbh, India, Cipla, Patalganga, India
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Abacavir 20mg/ml, oral solution, Bottle, 240 ml, Abacavir 300mg, tablets, 60 Tabs, Abacavir 60mg, dispersible tablets, 60 Tabs, Abacavir/Lamivudine 60/30mg, dispersible tablets, 60 Tabs, Efavirenz 600mg, tablets, 30 Tabs, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg, tablets, 30 Tabs, Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate 600/300/300mg, tablets, 30 Tabs, Lamivudine 10mg/ml, oral solution w/syringe, Bottle, 240 ml, Lamivudine 10mg/ml, oral solution, Bottle, 240 ml, Lamivudine/Nevirapine/Stavudine 150/200/30mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Stavudine 30/50/6mg, dispersible tablets, 60 Tabs, Lamivudine/Nevirapine/Stavudine 60/100/12mg, dispersible tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 30/50/60mg, dispersible tablets, 60 Tabs, Lamivudine/Stavudine 30/6mg, dispersible tablets, 60 Tabs, Lamivudine/Stavudine 60/12mg, dispersible tablets, 60 Tabs, Lamivudine/Tenofovir Disoproxil Fumarate 300/300mg, tablets, 30 Tabs, Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs, Lamivudine/Zidovudine 30/60mg, dispersible tablets, 60 Tabs, Lamivudine/Zidovudine 30/60mg, tablets, 60 Tabs, Lopinavir/Ritonavir 200/50mg, tablets, 120 Tabs, Nevirapine 200mg, tablets, 60 Tabs, Nevirapine 50mg, dispersible tablets, 60 Tabs, Tenofovir Disoproxil Fumarate 300mg, tablets, 30 Tabs, Zidovudine 10mg/ml, oral solution, Bottle, 240 ml, Zidovudine 300mg, tablets, 60 Tabs
+Brands: Generic
+Molecule/Test Types: Abacavir, Abacavir/Lamivudine, Efavirenz, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate, Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate, Lamivudine, Lamivudine/Nevirapine/Stavudine, Lamivudine/Nevirapine/Zidovudine, Lamivudine/Stavudine, Lamivudine/Tenofovir Disoproxil Fumarate, Lamivudine/Zidovudine, Lopinavir/Ritonavir, Nevirapine, Tenofovir Disoproxil Fumarate, Zidovudine
+Dosages: 10mg/ml, 150/200/30mg, 150/300/200mg, 150/300mg, 200/50mg, 200mg, 20mg/ml, 30/50/60mg, 30/50/6mg, 30/60mg, 30/6mg, 300/300mg, 300mg, 50mg, 60/100/12mg, 60/12mg, 60/30mg, 600/200/300mg, 600/300/300mg, 600mg, 60mg
+Dosage Forms: Chewable/dispersible tablet, Chewable/dispersible tablet - FDC, Oral solution, Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 117
+Total Products: 26
+Total Quantity Ordered: 6247700
+Total Order Value (USD): 39658694.6
+Average Pack Price: 7.48
+Average Unit Price: 0.14
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Air Charter, Ocean
+Total Freight Cost (USD): 1889796.42
+Average Freight Cost (USD): 12515.21
+Total Insurance Cost (USD): 63397.03
+Average Weight (KG): 4087.72
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 4.78
+On-Time Deliveries: 152
+Delayed Deliveries: 23
+On-Time Delivery Rate (%): 86.86
+Delivery Records Analyzed: 175
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-11-15 00:00:00
+Latest Purchase Order Date: 2015-08-04 00:00:00
+First Delivery Date: 2006-09-04 00:00:00
+Latest Delivery Date: 2015-09-02 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 175
+Unique Purchase Orders: 117
+Unique Shipment Numbers: 169
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: EMCURE PHARMACEUTICALS LTD
+
+BASIC INFORMATION
+--------------------------------
+Countries: Dominican Republic, Haiti, Nigeria, Rwanda, South Africa, Tanzania, Uganda, Vietnam
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, DDP, EXW
+Manufacturing Sites: Emcure Plot No.P-2, I.T-B.T. Park, Phase II, MIDC, Hinjwadi, Pune, India
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Atazanavir 150mg, capsules, 60 Caps, Atazanavir 200mg, capsules, 60 Caps, Atazanavir 300mg, capsules, 30 Caps, Atazanavir/Ritonavir 300/100mg, tablets, 30 Tabs, Efavirenz 600mg, tablets, 30 Tabs, Nevirapine 200mg, tablets, 60 Tabs
+Brands: Generic
+Molecule/Test Types: Atazanavir, Atazanavir/Ritonavir, Efavirenz, Nevirapine
+Dosages: 150mg, 200mg, 300/100mg, 300mg, 600mg
+Dosage Forms: Capsule, Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 34
+Total Products: 6
+Total Quantity Ordered: 790891
+Total Order Value (USD): 5756840.4
+Average Pack Price: 16.48
+Average Unit Price: 0.45
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Ocean
+Total Freight Cost (USD): 177920.98
+Average Freight Cost (USD): 5739.39
+Total Insurance Cost (USD): 8076.25
+Average Weight (KG): 1834.42
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 1.39
+On-Time Deliveries: 39
+Delayed Deliveries: 2
+On-Time Delivery Rate (%): 95.12
+Delivery Records Analyzed: 41
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2009-07-15 00:00:00
+Latest Purchase Order Date: 2015-05-07 00:00:00
+First Delivery Date: 2009-11-11 00:00:00
+Latest Delivery Date: 2015-09-02 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 41
+Unique Purchase Orders: 34
+Unique Shipment Numbers: 40
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ETHNOR DEL ISTMO S.A.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Haiti
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP
+Manufacturing Sites: Janssen Ortho LLC, Puerto Rico
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult
+Products: Darunavir 300mg [Prezista], tablets, 120 Tabs
+Brands: Prezista
+Molecule/Test Types: Darunavir
+Dosages: 300mg
+Dosage Forms: Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 2
+Total Products: 1
+Total Quantity Ordered: 142
+Total Order Value (USD): 9457.2
+Average Pack Price: 66.6
+Average Unit Price: 0.55
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 240.0
+Average Freight Cost (USD): 240.0
+Total Insurance Cost (USD): 11.7
+Average Weight (KG): 26.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 2
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 2
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2013-02-27 00:00:00
+Latest Purchase Order Date: 2013-10-23 00:00:00
+First Delivery Date: 2013-04-02 00:00:00
+Latest Delivery Date: 2014-02-24 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 2
+Unique Purchase Orders: 2
+Unique Shipment Numbers: 2
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: EY Laboratories
+
+BASIC INFORMATION
+--------------------------------
+Countries: Kenya, Nigeria
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, EXW
+Manufacturing Sites: EY Laboratories, USA
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, InstantChek HIV 1+2 Kit, 100 Tests
+Brands: InstantCHEK
+Molecule/Test Types: HIV 1/2, InstantChek HIV 1+2 Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 2
+Total Products: 1
+Total Quantity Ordered: 25
+Total Order Value (USD): 1975.0
+Average Pack Price: 80.0
+Average Unit Price: 0.8
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 803.6
+Average Freight Cost (USD): 803.6
+Total Insurance Cost (USD): 1.58
+Average Weight (KG): 18.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 2
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 2
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2012-01-19 00:00:00
+Latest Purchase Order Date: 2012-01-19 00:00:00
+First Delivery Date: 2007-01-10 00:00:00
+Latest Delivery Date: 2012-02-21 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 2
+Unique Purchase Orders: 2
+Unique Shipment Numbers: 2
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: GILEAD SCIENCES IRELAND, INC.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Vietnam, Zambia
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Gilead(Nycomed) Oranienburg DE
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult
+Products: Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg [Truvada], tablets, 30 Tabs, Tenofovir Disoproxil Fumarate 300mg [Viread], tablets, 30 Tabs
+Brands: Truvada, Viread
+Molecule/Test Types: Emtricitabine/Tenofovir Disoproxil Fumarate, Tenofovir Disoproxil Fumarate
+Dosages: 300/200mg, 300mg
+Dosage Forms: Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 4
+Total Products: 2
+Total Quantity Ordered: 18751
+Total Order Value (USD): 456138.75
+Average Pack Price: 19.31
+Average Unit Price: 0.65
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 31083.45
+Average Freight Cost (USD): 7770.86
+Total Insurance Cost (USD): 27.2
+Average Weight (KG): 374.25
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 4
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 4
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-12-02 00:00:00
+Latest Purchase Order Date: 2007-11-19 00:00:00
+First Delivery Date: 2006-09-01 00:00:00
+Latest Delivery Date: 2008-01-21 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 4
+Unique Purchase Orders: 4
+Unique Shipment Numbers: 4
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: GLAXOSMITHKLINE EXPORT LIMITED
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cote dIvoire, Guatemala, Mozambique, South Africa, Tanzania
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, DDP, EXW
+Manufacturing Sites: GSK Barnard Castle UK, GSK Mississauga (Canada), GSK Ware (UK)
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Abacavir 20mg/ml [Ziagen], oral solution, Bottle, 240 ml, Abacavir/Lamivudine/Zidovudine 300/150/300mg [Trizivir], tablets, 60 Tabs, Zidovudine 10mg/ml [Retrovir], solution for IV infusion injection, Vial 5 x 20 ml
+Brands: Retrovir, Trizivir, Ziagen
+Molecule/Test Types: Abacavir, Abacavir/Lamivudine/Zidovudine, Zidovudine
+Dosages: 10mg/ml, 20mg/ml, 300/150/300mg
+Dosage Forms: Injection, Oral solution, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 18
+Total Products: 3
+Total Quantity Ordered: 283308
+Total Order Value (USD): 3145376.72
+Average Pack Price: 24.62
+Average Unit Price: 0.96
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Ocean
+Total Freight Cost (USD): 119690.01
+Average Freight Cost (USD): 7979.33
+Total Insurance Cost (USD): 5345.93
+Average Weight (KG): 6224.12
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 20
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 20
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-01-24 00:00:00
+Latest Purchase Order Date: 2011-03-30 00:00:00
+First Delivery Date: 2008-05-08 00:00:00
+Latest Delivery Date: 2012-01-09 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 20
+Unique Purchase Orders: 18
+Unique Shipment Numbers: 19
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: HETERO LABS LIMITED
+
+BASIC INFORMATION
+--------------------------------
+Countries: Botswana, Burkina Faso, Cameroon, Ghana, Guyana, Haiti, Mozambique, Namibia, Nigeria, Rwanda, Senegal, South Africa, Tanzania, Togo, Uganda, Vietnam, Zambia, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, DDP, EXW
+Manufacturing Sites: Hetero Unit III Hyderabad IN, Hetero, Jadcherla, unit 5, IN
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Abacavir 300mg, tablets, 60 Tabs, Efavirenz 600mg, tablets, 30 Tabs, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg, tablets, 30 Tabs, Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate 600/300/300mg, tablets, 30 Tabs, Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg, tablets, 30 Tabs, Lamivudine 10mg/ml, oral solution, Bottle, 240 ml, Lamivudine 150mg, tablets, 60 Tabs, Lamivudine 300mg, tablets, 30 Tabs, Lamivudine/Nevirapine/Stavudine 150/200/30mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs, Lamivudine/Stavudine 150/30mg, tablets, 60 Tabs, Lamivudine/Tenofovir Disoproxil Fumarate 300/300mg, tablets, 30 Tabs, Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs, Nevirapine 200mg, tablets, 60 Tabs, Stavudine 30mg, capsules, 60 Caps, Tenofovir Disoproxil Fumarate 300mg, tablets, 30 Tabs, Zidovudine 300mg, tablets, 60 Tabs
+Brands: Generic
+Molecule/Test Types: Abacavir, Efavirenz, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate, Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate, Emtricitabine/Tenofovir Disoproxil Fumarate, Lamivudine, Lamivudine/Nevirapine/Stavudine, Lamivudine/Nevirapine/Zidovudine, Lamivudine/Stavudine, Lamivudine/Tenofovir Disoproxil Fumarate, Lamivudine/Zidovudine, Nevirapine, Stavudine, Tenofovir Disoproxil Fumarate, Zidovudine
+Dosages: 10mg/ml, 150/200/30mg, 150/300/200mg, 150/300mg, 150/30mg, 150mg, 200/300mg, 200mg, 300/300mg, 300mg, 30mg, 600/200/300mg, 600/300/300mg, 600mg
+Dosage Forms: Capsule, Oral solution, Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 147
+Total Products: 17
+Total Quantity Ordered: 7530849
+Total Order Value (USD): 42881567.05
+Average Pack Price: 5.91
+Average Unit Price: 0.15
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Air Charter, Ocean
+Total Freight Cost (USD): 2641009.83
+Average Freight Cost (USD): 15005.74
+Total Insurance Cost (USD): 57184.65
+Average Weight (KG): 3719.47
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -0.21
+On-Time Deliveries: 275
+Delayed Deliveries: 2
+On-Time Delivery Rate (%): 99.28
+Delivery Records Analyzed: 277
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-08-06 00:00:00
+Latest Purchase Order Date: 2015-07-28 00:00:00
+First Delivery Date: 2008-09-23 00:00:00
+Latest Delivery Date: 2015-09-07 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 277
+Unique Purchase Orders: 147
+Unique Shipment Numbers: 199
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: HUMAN GMBH
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cameroon
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Human Diagnostic
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, HEXAGON Rapid HIV Kit, 100 Tests
+Brands: Hexagon
+Molecule/Test Types: HIV 1/2, HEXAGON Rapid HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 3
+Total Products: 1
+Total Quantity Ordered: 80
+Total Order Value (USD): 8926.4
+Average Pack Price: 111.58
+Average Unit Price: 1.12
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 1552.34
+Average Freight Cost (USD): 776.17
+Total Insurance Cost (USD): 12.51
+Average Weight (KG): 38.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 3
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 3
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2011-09-15 00:00:00
+Latest Purchase Order Date: 2013-09-04 00:00:00
+First Delivery Date: 2011-11-18 00:00:00
+Latest Delivery Date: 2013-10-10 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 3
+Unique Purchase Orders: 3
+Unique Shipment Numbers: 3
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: Hoffmann-La Roche ltd Basel
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cote dIvoire, Guatemala, Mozambique, Nigeria, Rwanda, Tanzania, Uganda, Vietnam
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW, FCA
+Manufacturing Sites: Roche Basel, Roche Madrid
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Nelfinavir (as mesilate) 250mg [Viracept], tablets, 270 Tabs, Nelfinavir 50mg/g [Viracept], oral powder, 144g, Saquinavir 200mg [Invirase], capsules, 270 Caps, Saquinavir 500mg [Invirase], tablets, 120 Tabs
+Brands: Invirase, Viracept
+Molecule/Test Types: Nelfinavir, Nelfinavir (as mesilate), Saquinavir
+Dosages: 200mg, 250mg, 500mg, 50mg/g
+Dosage Forms: Capsule, Oral powder, Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 21
+Total Products: 4
+Total Quantity Ordered: 16115
+Total Order Value (USD): 1675900.15
+Average Pack Price: 118.4
+Average Unit Price: 0.7
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 72057.63
+Average Freight Cost (USD): 3431.32
+Total Insurance Cost (USD): 2851.81
+Average Weight (KG): 250.33
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 23
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 23
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-11-13 00:00:00
+Latest Purchase Order Date: 2011-11-02 00:00:00
+First Delivery Date: 2006-09-03 00:00:00
+Latest Delivery Date: 2012-07-05 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 23
+Unique Purchase Orders: 21
+Unique Shipment Numbers: 22
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: IDA FOUNDATION
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cote dIvoire, Haiti, Nigeria
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Gland Pharma Ltd Pally Factory, Ipca Dadra/Nagar Haveli IN, Meditab (for Cipla) Daman IN, Medopharm Malur Factory, INDIA, Micro Labs Ltd. (Brown & Burk), India, Novartis Pharma AG, Switzerland, Remedica, Limassol, Cyprus
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ACT, ANTM
+Product Subclassifications: ACT, Malaria
+Products: Artemether/Lumefantrine 20/120mg [Coartem], scored tablets, Blister 30 x 18 Tabs, Artesunate+Amodiaquine 50+153mg, tablets, co-blister 12+12 Tabs, Artesunate+Amodiaquine 50+153mg, tablets, co-blister 6+6 Tabs, Chloroquine 150mg base (as phosphate), [DON] tablets, 1000 Tabs, Quinine 300mg (as sulfate), tablets, Blister 100 x 10 Tabs, Quinine 600mg/2ml (as dihydrochloride), injection, 2ml x 100 Ampules, Sulfadoxine/Pyrimethamine 500/25mg, tablets, 1000 Tabs, Sulfadoxine/Pyrimethamine 500/25mg, tablets, Blister 10 x 3 Tabs
+Brands: Coartem, Generic
+Molecule/Test Types: Artemether/Lumefantrine, Artesunate+Amodiaquine, Chloroquine base (as phosphate), Quinine (as dihydrochloride), Quinine (as sulfate), Sulfadoxine/Pyrimethamine
+Dosages: 150mg, 20/120mg, 300mg, 50+153mg, 500/25mg, 600mg/2ml
+Dosage Forms: Injection, Tablet, Tablet - FDC, Tablet - FDC + blister, Tablet - FDC + co-blister, Tablet - blister
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 14
+Total Products: 8
+Total Quantity Ordered: 122166
+Total Order Value (USD): 74388.37
+Average Pack Price: 20.56
+Average Unit Price: 0.06
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 107686.72
+Average Freight Cost (USD): 7691.91
+Total Insurance Cost (USD): 142.17
+Average Weight (KG): 1066.14
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -13.53
+On-Time Deliveries: 17
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 17
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-06-02 00:00:00
+Latest Purchase Order Date: 2012-05-01 00:00:00
+First Delivery Date: 2008-07-31 00:00:00
+Latest Delivery Date: 2012-06-05 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 17
+Unique Purchase Orders: 14
+Unique Shipment Numbers: 14
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: IDIS LIMITED
+
+BASIC INFORMATION
+--------------------------------
+Countries: Dominican Republic, Guatemala, Guyana
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDU
+Manufacturing Sites: BMS Evansville, US, BMS Meymac, France, Bristol-Myers Squibb Anagni IT
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Pediatric
+Products: Atazanavir 150mg [Reyataz], capsules, 60 Caps, Didanosine 25mg [Videx], chewable tablets, 60 Tabs, Didanosine 50mg [Videx], chewable tablets, 60 Tabs
+Brands: Reyataz, Videx
+Molecule/Test Types: Atazanavir, Didanosine
+Dosages: 150mg, 25mg, 50mg
+Dosage Forms: Capsule, Chewable/dispersible tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 4
+Total Products: 3
+Total Quantity Ordered: 1205
+Total Order Value (USD): 117951.34
+Average Pack Price: 98.38
+Average Unit Price: 1.64
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 180.0
+Average Freight Cost (USD): 180.0
+Total Insurance Cost (USD): 232.07
+Average Weight (KG): 59.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 6
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 6
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2010-09-17 00:00:00
+Latest Purchase Order Date: 2011-01-25 00:00:00
+First Delivery Date: 2010-11-30 00:00:00
+Latest Delivery Date: 2012-05-21 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 6
+Unique Purchase Orders: 4
+Unique Shipment Numbers: 4
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: IMRES B.V.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Afghanistan, Congo, DRC
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Gland Pharma, Hyderabad, IN, Guilin OSD site, No 17, China, Mepro Pharm Wadhwan Unit II
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ANTM
+Product Subclassifications: Malaria
+Products: Quinine 600mg/2ml (as dihydrochloride), injection, 2ml x 100 Ampules, Quinine sulphate 300mg, film coated tablet, 1000 Tabs, Sulfadoxine/Pyrimethamine 500/25mg, tablets, 1000 Tabs
+Brands: Generic
+Molecule/Test Types: Quinine, Quinine (as dihydrochloride), Sulfadoxine/Pyrimethamine
+Dosages: 300mg, 500/25mg, 600mg/2ml
+Dosage Forms: Injection, Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 3
+Total Products: 3
+Total Quantity Ordered: 2179
+Total Order Value (USD): 57246.35
+Average Pack Price: 31.32
+Average Unit Price: 0.09
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 13339.0
+Average Freight Cost (USD): 4446.33
+Total Insurance Cost (USD): 62.77
+Average Weight (KG): 590.33
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 4
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 4
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2013-05-17 00:00:00
+Latest Purchase Order Date: 2015-02-09 00:00:00
+First Delivery Date: 2013-09-30 00:00:00
+Latest Delivery Date: 2015-07-12 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 4
+Unique Purchase Orders: 3
+Unique Shipment Numbers: 3
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: INTERNATIONAL HEALTHCARE DISTRIBUTORS
+
+BASIC INFORMATION
+--------------------------------
+Countries: Mozambique, Zambia, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP
+Manufacturing Sites: ABBVIE (Abbott) France, ABBVIE (Abbott) Logis. UK, ABBVIE (Abbott) St. P'burg USA, ABBVIE Ludwigshafen Germany, BMS Meymac, France
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Didanosine EC 250mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps, Lopinavir/Ritonavir 133.3/33.3mg [Kaletra], capsules, cool, 2 x 90 Caps, Lopinavir/Ritonavir 200/50mg [Aluvia], tablets, 120 Tabs, Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle 5 x 60 ml, Ritonavir 100mg [Norvir], capsules, cool, 84 Caps
+Brands: Aluvia, Kaletra, Norvir, Videx EC
+Molecule/Test Types: Didanosine EC, Lopinavir/Ritonavir, Ritonavir
+Dosages: 100mg, 133.3/33.3mg, 200/50mg, 250mg, 80/20mg/ml
+Dosage Forms: Capsule, Delayed-release capsules - blister, Oral solution, Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 10
+Total Products: 5
+Total Quantity Ordered: 12844
+Total Order Value (USD): 411634.85
+Average Pack Price: 23.3
+Average Unit Price: 0.21
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 1100.2
+Average Freight Cost (USD): 1100.2
+Total Insurance Cost (USD): 849.64
+Average Weight (KG): 538.6
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 10
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 10
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-12-05 00:00:00
+Latest Purchase Order Date: 2010-05-25 00:00:00
+First Delivery Date: 2006-11-07 00:00:00
+Latest Delivery Date: 2010-07-08 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 10
+Unique Purchase Orders: 10
+Unique Shipment Numbers: 10
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: INVERNESS MEDICAL INNOVATIONS HONG KONG LTD
+
+BASIC INFORMATION
+--------------------------------
+Countries: Pakistan
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Alere Medical Co., Ltd.
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Determine Complete HIV Kit, 100 Tests
+Brands: Determine
+Molecule/Test Types: HIV 1/2, Determine Complete HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 2
+Total Products: 1
+Total Quantity Ordered: 8968
+Total Order Value (USD): 717440.0
+Average Pack Price: 80.0
+Average Unit Price: 0.8
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 41179.22
+Average Freight Cost (USD): 20589.61
+Total Insurance Cost (USD): 1005.86
+Average Weight (KG): 1846.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 2
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 2
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2012-07-09 00:00:00
+Latest Purchase Order Date: 2012-07-09 00:00:00
+First Delivery Date: 2013-09-09 00:00:00
+Latest Delivery Date: 2014-03-17 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 2
+Unique Purchase Orders: 2
+Unique Shipment Numbers: 2
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: INVERNESS MEDICAL INNOVATIONS SOUTH AFRICA (PTY) LTD
+
+BASIC INFORMATION
+--------------------------------
+Countries: Namibia
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Inverness Japan, Inverness USA
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Clearview Complete Kit, 25 Tests, HIV 1/2, Determine HIV Kit, without Lancets, 100 Tests
+Brands: Clearview, Determine
+Molecule/Test Types: HIV 1/2, Clearview Complete Kit, HIV 1/2, Determine HIV Kit, without Lancets
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 2
+Total Quantity Ordered: 10
+Total Order Value (USD): 715.0
+Average Pack Price: 72.5
+Average Unit Price: 1.85
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 963.34
+Average Freight Cost (USD): 963.34
+Total Insurance Cost (USD): 1.4
+Average Weight (KG): 3.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 2
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 2
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-11-20 00:00:00
+Latest Purchase Order Date: 2008-11-20 00:00:00
+First Delivery Date: 2009-01-27 00:00:00
+Latest Delivery Date: 2009-01-27 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 2
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: JANSSEN SCIENCES IRELAND UC (FORMERLY JANSSEN R&D IRELAND)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Haiti, Mozambique, Uganda
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, EXW, FCA
+Manufacturing Sites: Janssen-Cilag, Latina, IT
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult
+Products: Darunavir 600mg [Prezista], tablets, 60 Tabs, Etravirine 100mg [Intelence], tablets, 120 Tabs
+Brands: Intelence, Prezista
+Molecule/Test Types: Darunavir, Etravirine
+Dosages: 100mg, 600mg
+Dosage Forms: Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 7
+Total Products: 2
+Total Quantity Ordered: 1778
+Total Order Value (USD): 84474.0
+Average Pack Price: 48.86
+Average Unit Price: 0.73
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 2364.26
+Average Freight Cost (USD): 788.09
+Total Insurance Cost (USD): 87.65
+Average Weight (KG): 104.33
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 7
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 7
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2014-07-28 00:00:00
+Latest Purchase Order Date: 2015-01-28 00:00:00
+First Delivery Date: 2014-11-01 00:00:00
+Latest Delivery Date: 2015-05-13 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 7
+Unique Purchase Orders: 7
+Unique Shipment Numbers: 7
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: JSI R&T INSTITUTE, INC.
+
+BASIC INFORMATION
+--------------------------------
+Countries: South Africa
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: ABBVIE (Abbott) France, ABBVIE (Abbott) Logis. UK, Aspen-OSD, Port Elizabeth, SA, Aurobindo Unit III, India, BI, Ingelheim, Germany, BMS Meymac, France, GSK Aranda, GSK Cape Town Factory (South Africa), GSK Mississauga (Canada), MSD Midrand, J'burg, SA
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Didanosine 2g [Videx], powder for oral solution 10mg/ml, reconstitute to 200 ml, Didanosine EC 250mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps, Didanosine EC 400mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps, Efavirenz 200mg [Stocrin/Sustiva], capsule, 90 Caps, Efavirenz 50mg [Stocrin/Sustiva], capsule, 30 Caps, Efavirenz 600mg [Stocrin/Sustiva], tablets, 30 Tabs, Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg [Truvada], tablets, 30 Tabs, Lamivudine 10mg/ml [Epivir], oral solution, Bottle, 240 ml, Lamivudine 150mg [Epivir], tablets, 60 Tabs, Lopinavir/Ritonavir 133.3/33.3mg [Kaletra], capsules, cool, 2 x 90 Caps, Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle 5 x 60 ml, Nevirapine 200mg [Viramune], tablets, 60 Tabs, Ritonavir 100mg [Norvir], capsules, cool, 84 Caps, Ritonavir 80mg/ml [Norvir], oral solution, cool, Bottle, 90 ml, Stavudine 1mg/ml [Zerit], powder for oral solution, Bottle, 200 ml, Stavudine 20mg [Zerit], capsules, 60 Caps, Stavudine 30mg [Zerit], capsules, 60 Caps, Stavudine 40mg [Zerit], capsules, 60 Caps, Tenofovir Disoproxil Fumarate 300mg [Viread], tablets, 30 Tabs, Zidovudine 10mg/ml [Retrovir], oral solution, Bottle, 200 ml, Zidovudine 300mg [Retrovir], tablets, 60 Tabs, Zidovudine 300mg, tablets, 60 Tabs
+Brands: Epivir, Generic, Kaletra, Norvir, Retrovir, Stocrin/Sustiva, Truvada, Videx, Videx EC, Viramune, Viread, Zerit
+Molecule/Test Types: Didanosine, Didanosine EC, Efavirenz, Emtricitabine/Tenofovir Disoproxil Fumarate, Lamivudine, Lopinavir/Ritonavir, Nevirapine, Ritonavir, Stavudine, Tenofovir Disoproxil Fumarate, Zidovudine
+Dosages: 100mg, 10mg/ml, 133.3/33.3mg, 150mg, 1mg/ml, 200mg, 20mg, 250mg, 2g, 300/200mg, 300mg, 30mg, 400mg, 40mg, 50mg, 600mg, 80/20mg/ml, 80mg/ml
+Dosage Forms: Capsule, Delayed-release capsules - blister, Oral solution, Powder for oral solution, Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 5
+Total Products: 22
+Total Quantity Ordered: 17043
+Total Order Value (USD): 250689.59
+Average Pack Price: 20.19
+Average Unit Price: 0.37
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Truck
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 412.6
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -15.21
+On-Time Deliveries: 37
+Delayed Deliveries: 1
+On-Time Delivery Rate (%): 97.37
+Delivery Records Analyzed: 38
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2007-11-12 00:00:00
+Latest Purchase Order Date: 2009-09-22 00:00:00
+First Delivery Date: 2007-01-24 00:00:00
+Latest Delivery Date: 2010-02-15 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 38
+Unique Purchase Orders: 5
+Unique Shipment Numbers: 8
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: KAS MEDICS LIMITED
+
+BASIC INFORMATION
+--------------------------------
+Countries: Tanzania
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: Inverness Japan
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Determine Complete HIV Kit, 100 Tests
+Brands: Determine
+Molecule/Test Types: HIV 1/2, Determine Complete HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 110
+Total Order Value (USD): 12650.0
+Average Pack Price: 115.0
+Average Unit Price: 1.15
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Truck
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 24.79
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2009-01-26 00:00:00
+Latest Purchase Order Date: 2009-01-26 00:00:00
+First Delivery Date: 2009-02-23 00:00:00
+Latest Delivery Date: 2009-02-23 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: LAWRENCE LABORATORIES (SUBSIDIARY OF BRISTOL MYERS SQUIBB)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cote dIvoire, Haiti, Rwanda, Tanzania, Vietnam, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: FCA
+Manufacturing Sites: BMS Evansville, US, Bristol-Myers Squibb Anagni IT
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Atazanavir 150mg [Reyataz], capsules, 60 Caps, Didanosine 100mg [Videx],chewable tablets, 60 Tabs, Didanosine 25mg [Videx], chewable tablets, 60 Tabs, Didanosine 2g [Videx], powder for oral solution 10mg/ml, reconstitute to 200 ml, Didanosine EC 250mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps, Didanosine EC 400mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps, Stavudine 1mg/ml [Zerit], powder for oral solution, Bottle, 200 ml
+Brands: Reyataz, Videx, Videx EC, Zerit
+Molecule/Test Types: Atazanavir, Didanosine, Didanosine EC, Stavudine
+Dosages: 100mg, 150mg, 1mg/ml, 250mg, 25mg, 2g, 400mg
+Dosage Forms: Capsule, Chewable/dispersible tablet, Delayed-release capsules - blister, Powder for oral solution
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 15
+Total Products: 7
+Total Quantity Ordered: 40151
+Total Order Value (USD): 730794.35
+Average Pack Price: 13.73
+Average Unit Price: 0.29
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 44133.34
+Average Freight Cost (USD): 3152.38
+Total Insurance Cost (USD): 1180.53
+Average Weight (KG): 300.36
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 18
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 18
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2011-04-14 00:00:00
+Latest Purchase Order Date: 2014-06-30 00:00:00
+First Delivery Date: 2011-06-27 00:00:00
+Latest Delivery Date: 2014-08-22 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 18
+Unique Purchase Orders: 15
+Unique Shipment Numbers: 15
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: MEDMIRA EAST AFRICA LTD.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Kenya
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DAP
+Manufacturing Sites: MedMira Inc.
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV, Reveal G3 Rapid HIV-1 Antibody Test, 30 Tests
+Brands: Reveal
+Molecule/Test Types: HIV, Reveal G3 Rapid HIV-1 Antibody Test
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 50
+Total Order Value (USD): 2550.0
+Average Pack Price: 51.0
+Average Unit Price: 1.7
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 3.58
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2012-01-18 00:00:00
+Latest Purchase Order Date: 2012-01-18 00:00:00
+First Delivery Date: 2012-02-06 00:00:00
+Latest Delivery Date: 2012-02-06 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: MERCK SHARP & DOHME IDEA GMBH (FORMALLY MERCK SHARP & DOHME B.V.)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cameroon, Cote dIvoire, Haiti, Mozambique, Nigeria, Rwanda, Tanzania, Uganda, Zambia
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, DDU
+Manufacturing Sites: MSD Elkton USA, MSD Patheon, Canada, MSD South Granville Australia, MSD, Haarlem, NL
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Efavirenz 200mg [Stocrin/Sustiva], capsule, 90 Caps, Efavirenz 30mg/ml [Stocrin/Sustiva], oral solution, Bottle, 180 ml, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg [Atripla], tablets, 30 Tabs, Indinavir 400mg [Crixivan], capsules, 180 Caps, Raltegravir 400mg [Isentress], tablets, 60 Tabs
+Brands: Atripla, Crixivan, Isentress, Stocrin/Sustiva
+Molecule/Test Types: Efavirenz, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate, Indinavir, Raltegravir
+Dosages: 200mg, 30mg/ml, 400mg, 600/200/300mg
+Dosage Forms: Capsule, Oral solution, Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 61
+Total Products: 5
+Total Quantity Ordered: 197254
+Total Order Value (USD): 8776716.72
+Average Pack Price: 46.07
+Average Unit Price: 0.8
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 65513.41
+Average Freight Cost (USD): 1424.2
+Total Insurance Cost (USD): 16718.9
+Average Weight (KG): 511.62
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -1.13
+On-Time Deliveries: 67
+Delayed Deliveries: 1
+On-Time Delivery Rate (%): 98.53
+Delivery Records Analyzed: 68
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-09-17 00:00:00
+Latest Purchase Order Date: 2015-05-01 00:00:00
+First Delivery Date: 2007-01-08 00:00:00
+Latest Delivery Date: 2015-08-26 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 68
+Unique Purchase Orders: 61
+Unique Shipment Numbers: 61
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: MICRO LABS LIMITED
+
+BASIC INFORMATION
+--------------------------------
+Countries: Congo, DRC, Guyana, Haiti, Rwanda, Uganda, Vietnam, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Micro labs, Verna, Goa, India
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Efavirenz 200mg, capsule, 90 Caps, Efavirenz 50mg, capsule, 30 Caps, Efavirenz 600mg, tablets, 30 Tabs, Lamivudine 150mg, tablets, 60 Tabs, Nevirapine 200mg, tablets, 60 Tabs
+Brands: Generic
+Molecule/Test Types: Efavirenz, Lamivudine, Nevirapine
+Dosages: 150mg, 200mg, 50mg, 600mg
+Dosage Forms: Capsule, Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 25
+Total Products: 5
+Total Quantity Ordered: 629383
+Total Order Value (USD): 1457654.62
+Average Pack Price: 2.38
+Average Unit Price: 0.06
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Air Charter, Ocean
+Total Freight Cost (USD): 194250.1
+Average Freight Cost (USD): 8093.75
+Total Insurance Cost (USD): 1753.29
+Average Weight (KG): 2039.21
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 35
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 35
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2012-07-18 00:00:00
+Latest Purchase Order Date: 2014-07-31 00:00:00
+First Delivery Date: 2012-12-10 00:00:00
+Latest Delivery Date: 2015-02-12 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 35
+Unique Purchase Orders: 25
+Unique Shipment Numbers: 25
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: MISSIONPHARMA A/S
+
+BASIC INFORMATION
+--------------------------------
+Countries: Ethiopia, Nigeria
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Novartis Pharma Suffern, USA, Weifa A.S., Hausmanngt. 6, P.O. Box 9113 Grønland, 0133, Oslo, Norway
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ACT, ANTM
+Product Subclassifications: ACT, Malaria
+Products: Artemether/Lumefantrine 20/120mg [Coartem], scored tablets, Blister 30 x 18 Tabs, Primaquine 15mg base (as diphosphate), tablets, 1000 Tabs
+Brands: Coartem, Generic
+Molecule/Test Types: Artemether/Lumefantrine, Primaquine base (as diphosphate)
+Dosages: 15mg, 20/120mg
+Dosage Forms: Tablet, Tablet - FDC + blister
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 3
+Total Products: 2
+Total Quantity Ordered: 4032
+Total Order Value (USD): 142274.88
+Average Pack Price: 38.42
+Average Unit Price: 0.06
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 32084.69
+Average Freight Cost (USD): 10694.9
+Total Insurance Cost (USD): 278.34
+Average Weight (KG): 422.33
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 3
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 3
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-06-10 00:00:00
+Latest Purchase Order Date: 2009-04-10 00:00:00
+First Delivery Date: 2008-08-13 00:00:00
+Latest Delivery Date: 2009-10-27 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 3
+Unique Purchase Orders: 3
+Unique Shipment Numbers: 3
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: MSD LATIN AMERICA SERVICES, S. DE R.L. DE C.V.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Haiti
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP
+Manufacturing Sites: MSD, Haarlem, NL
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Efavirenz 30mg/ml [Stocrin/Sustiva], oral solution, Bottle, 180 ml, Raltegravir 400mg [Isentress], tablets, 60 Tabs
+Brands: Isentress, Stocrin/Sustiva
+Molecule/Test Types: Efavirenz, Raltegravir
+Dosages: 30mg/ml, 400mg
+Dosage Forms: Oral solution, Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 2
+Total Products: 2
+Total Quantity Ordered: 820
+Total Order Value (USD): 29323.2
+Average Pack Price: 36.23
+Average Unit Price: 0.5
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 34.51
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 2
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 2
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2015-05-18 00:00:00
+Latest Purchase Order Date: 2015-05-22 00:00:00
+First Delivery Date: 2015-08-26 00:00:00
+Latest Delivery Date: 2015-09-07 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 2
+Unique Purchase Orders: 2
+Unique Shipment Numbers: 2
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Benin, Cameroon, Cote dIvoire, Dominican Republic, Ethiopia, Ghana, Haiti, Malawi, Namibia, Nigeria, Rwanda, Swaziland, Tanzania, Uganda, Vietnam, Zambia, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, EXW
+Manufacturing Sites: Mylan (formerly Matrix) Nashik, Mylan,  H-12 & H-13, India
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Abacavir 300mg, tablets, 60 Tabs, Abacavir/Lamivudine 60/30mg, tablets, 60 Tabs, Abacavir/Lamivudine 600/300mg, tablets, 30 Tabs, Abacavir/Lamivudine/Zidovudine 300/150/300mg, tablets, 60 Tabs, Atazanavir 300mg, capsules, 30 Caps, Atazanavir/Ritonavir 300/100mg, tablets, 30 Tabs, Efavirenz 200mg, tablets, 30 Tabs, Efavirenz 600mg, tablets, 30 Tabs, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg, tablets, 30 Tabs, Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate 600/300/300mg, tablets, 30 Tabs, Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg, tablets, 30 Tabs, Lamivudine 150mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 30/50/60mg, dispersible tablets, 60 Tabs, Lamivudine/Tenofovir Disoproxil Fumarate 300/300mg, tablets, 30 Tabs, Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs, Lamivudine/Zidovudine 30/60mg, dispersible tablets, 60 Tabs, Lamivudine/Zidovudine 30/60mg, tablets, 60 Tabs, Lopinavir/Ritonavir 200/50mg, tablets, 120 Tabs, Nevirapine 200mg, tablets, 60 Tabs, Tenofovir Disoproxil Fumarate 300mg, tablets, 30 Tabs, Zidovudine 300mg, tablets, 60 Tabs
+Brands: Generic
+Molecule/Test Types: Abacavir, Abacavir/Lamivudine, Abacavir/Lamivudine/Zidovudine, Atazanavir, Atazanavir/Ritonavir, Efavirenz, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate, Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate, Emtricitabine/Tenofovir Disoproxil Fumarate, Lamivudine, Lamivudine/Nevirapine/Zidovudine, Lamivudine/Tenofovir Disoproxil Fumarate, Lamivudine/Zidovudine, Lopinavir/Ritonavir, Nevirapine, Tenofovir Disoproxil Fumarate, Zidovudine
+Dosages: 150/300/200mg, 150/300mg, 150mg, 200/300mg, 200/50mg, 200mg, 30/50/60mg, 30/60mg, 300/100mg, 300/150/300mg, 300/300mg, 300mg, 60/30mg, 600/200/300mg, 600/300/300mg, 600/300mg, 600mg
+Dosage Forms: Capsule, Chewable/dispersible tablet - FDC, Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 224
+Total Products: 22
+Total Quantity Ordered: 7739464
+Total Order Value (USD): 72213665.51
+Average Pack Price: 10.62
+Average Unit Price: 0.29
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Ocean
+Total Freight Cost (USD): 3123023.5
+Average Freight Cost (USD): 13067.04
+Total Insurance Cost (USD): 103144.93
+Average Weight (KG): 3328.54
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -0.62
+On-Time Deliveries: 315
+Delayed Deliveries: 2
+On-Time Delivery Rate (%): 99.37
+Delivery Records Analyzed: 317
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2007-12-03 00:00:00
+Latest Purchase Order Date: 2015-06-02 00:00:00
+First Delivery Date: 2008-01-28 00:00:00
+Latest Delivery Date: 2015-08-02 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 317
+Unique Purchase Orders: 224
+Unique Shipment Numbers: 250
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: NOVARTIS PHARMA SERVICES AG
+
+BASIC INFORMATION
+--------------------------------
+Countries: Nigeria
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Novartis Pharma Suffern, USA
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ACT
+Product Subclassifications: ACT
+Products: Artemether/Lumefantrine 20/120mg [Coartem], scored tablets, Blister 30 x 24 Tabs
+Brands: Coartem
+Molecule/Test Types: Artemether/Lumefantrine
+Dosages: 20/120mg
+Dosage Forms: Tablet - FDC + blister
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 5
+Total Products: 1
+Total Quantity Ordered: 10129
+Total Order Value (USD): 456065.4
+Average Pack Price: 43.68
+Average Unit Price: 0.06
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 47138.58
+Average Freight Cost (USD): 9427.72
+Total Insurance Cost (USD): 685.68
+Average Weight (KG): 1409.4
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 5
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 5
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2010-12-07 00:00:00
+Latest Purchase Order Date: 2012-05-15 00:00:00
+First Delivery Date: 2011-02-28 00:00:00
+Latest Delivery Date: 2012-12-03 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 5
+Unique Purchase Orders: 5
+Unique Shipment Numbers: 5
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: OMEGA DIAGNOSTICS LTD
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cote dIvoire
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: OMEGA Diagnostics, UK
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Visitect Kit, 25 Tests
+Brands: Visitect
+Molecule/Test Types: HIV 1/2, Visitect Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 44
+Total Order Value (USD): 1375.0
+Average Pack Price: 31.25
+Average Unit Price: 1.25
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 633.73
+Average Freight Cost (USD): 633.73
+Total Insurance Cost (USD): 0.0
+Average Weight (KG): 15.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: NaT
+Latest Purchase Order Date: NaT
+First Delivery Date: 2006-05-10 00:00:00
+Latest Delivery Date: 2006-05-10 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: Orasure Technologies Inc.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Botswana, Cameroon, Cote dIvoire, Haiti, Kazakhstan, Lesotho, Mali, Nigeria, Zimbabwe
+Managed By: Haiti Field Office, PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIF, CIP, DDP, EXW
+Manufacturing Sites: Orasure Technologies, Inc, Orasure Technologies, Inc USA, Pacific Biotech, Thailand
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test, HIV test - Ancillary
+Products: #109435**HIV, OraQuick Controls Kit, 3 Vials, HIV 1/2, OraQuick Advance HIV Rapid Antibody Kit, 100 Tests, HIV 1/2, OraQuick Rapid Antibody Kit, 100 Tests, HIV, OraQuick Controls Kit, 3 Vials
+Brands: OraQuick
+Molecule/Test Types: HIV 1/2, OraQuick Advance HIV Rapid Antibody Kit, HIV 1/2, OraQuick Rapid Antibody Kit, HIV, OraQuick Controls Kit, 3 Vials
+Dosages: N/A
+Dosage Forms: Test kit, Test kit - Ancillary
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 56
+Total Products: 4
+Total Quantity Ordered: 4664
+Total Order Value (USD): 1581202.5
+Average Pack Price: 291.34
+Average Unit Price: 5.34
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 215498.69
+Average Freight Cost (USD): 4897.7
+Total Insurance Cost (USD): 2187.77
+Average Weight (KG): 225.75
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.5
+On-Time Deliveries: 55
+Delayed Deliveries: 1
+On-Time Delivery Rate (%): 98.21
+Delivery Records Analyzed: 56
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2007-05-01 00:00:00
+Latest Purchase Order Date: 2015-06-25 00:00:00
+First Delivery Date: 2006-07-14 00:00:00
+Latest Delivery Date: 2015-07-23 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 56
+Unique Purchase Orders: 56
+Unique Shipment Numbers: 56
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: Orgenics, Ltd
+
+BASIC INFORMATION
+--------------------------------
+Countries: Angola, Benin, Botswana, Burundi, Cameroon, Congo, DRC, Cote dIvoire, Dominican Republic, Ethiopia, Guinea, Guyana, Haiti, Kenya, Kyrgyzstan, Lesotho, Liberia, Malawi, Mali, Mozambique, Namibia, Nigeria, Pakistan, Rwanda, Senegal, Sierra Leone, South Sudan, Sudan, Swaziland, Tanzania, Uganda, Zambia, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP, DDP, EXW, FCA
+Manufacturing Sites: Alere Medical Co., Ltd., Chembio Diagnostics Sys. Inc., INVERNESS ANY, INVERNESS ORGENICS LINE, Inverness Japan, Inverness USA, Not Applicable
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test, HIV test - Ancillary
+Products: Capillary Tubes, for Determine, EDTA, 50uL,100 Pcs, Chase Buffer, Determine, 100 Tests, 2.5ml x 1 Vial, HIV 1/2, Clearview Complete Kit, 25 Tests, HIV 1/2, Determine Complete HIV Kit, 100 Tests, HIV 1/2, Determine HIV Kit, without Lancets, 100 Tests, HIV 1/2, Determine Kit without Lancets, Buffer or Caplillary Tubes, 100 Tests, HIV 1/2, DoubleCheck Gold Kit, 20 Tests, HIV 1/2, DoubleCheck II Kit, 40 Tests, HIV 1/2, ImmunoComb II BiSpot EIA Kit, 36 Tests, HIV 1/2, ImmunoComb TriSpot Ag - Ab Kit, 36 Tests, HIV, Lancet, Safety, for HIV Test kits, 100 Pcs
+Brands: Clearview, Determine, DoubleCheck, Generic, ImmunoComb
+Molecule/Test Types: Chase Buffer, Determine, 100 Tests, 2.5ml x 1 Vial, HIV 1/2, Clearview Complete Kit, HIV 1/2, Determine Complete HIV Kit, HIV 1/2, Determine HIV Kit, without Lancets, HIV 1/2, Determine Kit without Lancets, Buffer or Capillary Tubes, 100 Tests, HIV 1/2, DoubleCheck Gold Kit, HIV 1/2, DoubleCheck II Kit, HIV 1/2, ImmunoComb II BiSpot EIA Kit, HIV 1/2, ImmunoComb TriSpot Ag - Ab Kit, HIV, Capillary Tubes, for Determine, EDTA, 50uL,100 Pcs, HIV, Lancet, Safety, for HIV Test kits, 100 Pcs
+Dosages: N/A
+Dosage Forms: Test kit, Test kit - Ancillary
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 427
+Total Products: 11
+Total Quantity Ordered: 1907097
+Total Order Value (USD): 147703351.01
+Average Pack Price: 70.08
+Average Unit Price: 1.01
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Ocean
+Total Freight Cost (USD): 9834527.02
+Average Freight Cost (USD): 16336.42
+Total Insurance Cost (USD): 215253.12
+Average Weight (KG): 1146.84
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.84
+On-Time Deliveries: 656
+Delayed Deliveries: 98
+On-Time Delivery Rate (%): 87.0
+Delivery Records Analyzed: 754
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2007-07-25 00:00:00
+Latest Purchase Order Date: 2015-07-17 00:00:00
+First Delivery Date: 2007-08-07 00:00:00
+Latest Delivery Date: 2015-08-28 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 754
+Unique Purchase Orders: 427
+Unique Shipment Numbers: 667
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: PHARMACY DIRECT
+
+BASIC INFORMATION
+--------------------------------
+Countries: South Africa
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: ABBVIE (Abbott) France, ABBVIE (Abbott) Logis. UK, Aspen-OSD, Port Elizabeth, SA, Aurobindo Unit III, India, Aurobindo Unit VII, IN, BMS Evansville, US, GSK Cape Town Factory (South Africa), Hetero Unit III Hyderabad IN, Janssen-Cilag, Latina, IT, MSD, Haarlem, NL, Mylan (formerly Matrix) Nashik, Roche Basel, Roche Madrid
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Abacavir 20mg/ml, oral solution, Bottle, 240 ml, Abacavir 300mg, tablets, 60 Tabs, Atazanavir 150mg [Reyataz], capsules, 60 Caps, Darunavir 300mg [Prezista], tablets, 120 Tabs, Darunavir 600mg [Prezista], tablets, 60 Tabs, Didanosine 250mg, delayed-release capsules, 30 Caps, Didanosine 400mg, delayed-release capsules, 30 Caps, Efavirenz 200mg, capsule, 90 Caps, Efavirenz 50mg, capsule, 30 Caps, Efavirenz 600mg, tablets, 30 Tabs, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg, tablets, 30 Tabs, Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg, tablets, 30 Tabs, Etravirine 100mg [Intelence], tablets, 120 Tabs, Lamivudine 10mg/ml, oral solution, Bottle, 240 ml, Lamivudine 150mg [Epivir], tablets, 60 Tabs, Lamivudine 150mg, tablets, 60 Tabs, Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs, Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle 5 x 60 ml, Nevirapine 200mg, tablets, 60 Tabs, Raltegravir 400mg [Isentress], tablets, 60 Tabs, Ritonavir 80mg/ml [Norvir], oral solution, cool, Bottle, 90 ml, Saquinavir 200mg [Invirase], capsules, 270 Caps, Tenofovir Disoproxil Fumarate 300mg [Viread], tablets, 30 Tabs, Tenofovir Disoproxil Fumarate 300mg, tablets, 30 Tabs, Zidovudine 300mg, tablets, 60 Tabs
+Brands: Epivir, Generic, Intelence, Invirase, Isentress, Kaletra, Norvir, Prezista, Reyataz, Viread
+Molecule/Test Types: Abacavir, Atazanavir, Darunavir, Didanosine, Efavirenz, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate, Emtricitabine/Tenofovir Disoproxil Fumarate, Etravirine, Lamivudine, Lamivudine/Zidovudine, Lopinavir/Ritonavir, Nevirapine, Raltegravir, Ritonavir, Saquinavir, Tenofovir Disoproxil Fumarate, Zidovudine
+Dosages: 100mg, 10mg/ml, 150/300mg, 150mg, 200/300mg, 200mg, 20mg/ml, 250mg, 300mg, 400mg, 50mg, 600/200/300mg, 600mg, 80/20mg/ml, 80mg/ml
+Dosage Forms: Capsule, Delayed-release capsules, Oral solution, Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 36
+Total Products: 25
+Total Quantity Ordered: 31654
+Total Order Value (USD): 873335.66
+Average Pack Price: 25.1
+Average Unit Price: 0.44
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Truck
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 1017.51
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 326
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 326
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2013-09-19 00:00:00
+Latest Purchase Order Date: 2015-08-24 00:00:00
+First Delivery Date: 2014-02-05 00:00:00
+Latest Delivery Date: 2015-08-24 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 326
+Unique Purchase Orders: 36
+Unique Shipment Numbers: 58
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: PLURIPHARM S.A.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Haiti
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP
+Manufacturing Sites: Not Applicable
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Capillus HIV Kit, 100 Tests
+Brands: Capillus
+Molecule/Test Types: HIV 1/2, Capillus HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 12
+Total Order Value (USD): 3240.0
+Average Pack Price: 270.0
+Average Unit Price: 2.7
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 0.0
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: NaT
+Latest Purchase Order Date: NaT
+First Delivery Date: 2006-09-15 00:00:00
+Latest Delivery Date: 2006-09-15 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: PUETRO RICO PHARMACEUTICAL, INC.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Guyana
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Gilead(Nycomed) Oranienburg DE
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult
+Products: Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg [Truvada], tablets, 30 Tabs
+Brands: Truvada
+Molecule/Test Types: Emtricitabine/Tenofovir Disoproxil Fumarate
+Dosages: 300/200mg
+Dosage Forms: Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 4900
+Total Order Value (USD): 147931.0
+Average Pack Price: 30.19
+Average Unit Price: 1.01
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 2748.16
+Average Freight Cost (USD): 2748.16
+Total Insurance Cost (USD): 289.94
+Average Weight (KG): 390.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2009-06-29 00:00:00
+Latest Purchase Order Date: 2009-06-29 00:00:00
+First Delivery Date: 2009-08-17 00:00:00
+Latest Delivery Date: 2009-08-17 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: Premier Medical Corporation Ltd.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Botswana, Haiti, Kenya, Rwanda, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Premier Med. Corp Ltd. India, Premier Medical Corporation
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT, MRDT
+Product Subclassifications: HIV test, Malaria
+Products: HIV 1/2/O, First Response HIV 1-2.0, v.3.0 Cards Kit, 30 Tests, Malaria Antigen P.f Kit, 30 x 1 Test
+Brands: First Response, Generic
+Molecule/Test Types: HIV 1/2/O, First Response HIV 1-2.0, v.3.0 Cards Kit, Malaria Antigen P.f Kit, 30 x 1 Test
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 11
+Total Products: 2
+Total Quantity Ordered: 42486
+Total Order Value (USD): 868202.5
+Average Pack Price: 19.91
+Average Unit Price: 0.66
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 95744.41
+Average Freight Cost (USD): 7978.7
+Total Insurance Cost (USD): 1248.84
+Average Weight (KG): 1135.58
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -4.0
+On-Time Deliveries: 12
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 12
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-12-28 00:00:00
+Latest Purchase Order Date: 2013-05-15 00:00:00
+First Delivery Date: 2007-01-17 00:00:00
+Latest Delivery Date: 2013-08-05 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 12
+Unique Purchase Orders: 11
+Unique Shipment Numbers: 12
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: RAININ INSTRUMENT, LLC.
+
+BASIC INFORMATION
+--------------------------------
+Countries: South Africa
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: ABBVIE (Abbott) Logis. UK
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Pediatric
+Products: Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle 5 x 60 ml
+Brands: Kaletra
+Molecule/Test Types: Lopinavir/Ritonavir
+Dosages: 80/20mg/ml
+Dosage Forms: Oral solution
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 2
+Total Order Value (USD): 46.9
+Average Pack Price: 23.45
+Average Unit Price: 0.08
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Truck
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 0.06
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2013-08-13 00:00:00
+Latest Purchase Order Date: 2013-08-13 00:00:00
+First Delivery Date: 2014-02-10 00:00:00
+Latest Delivery Date: 2014-02-10 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: RANBAXY Fine Chemicals LTD.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cote dIvoire
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Ranbaxy Fine Chemicals LTD
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV, Reveal G3 Rapid HIV-1 Antibody Test, 30 Tests
+Brands: Reveal
+Molecule/Test Types: HIV, Reveal G3 Rapid HIV-1 Antibody Test
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 2
+Total Products: 1
+Total Quantity Ordered: 38
+Total Order Value (USD): 1102.0
+Average Pack Price: 29.0
+Average Unit Price: 0.97
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 1639.87
+Average Freight Cost (USD): 819.94
+Total Insurance Cost (USD): 0.0
+Average Weight (KG): 13.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 2
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 2
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: NaT
+Latest Purchase Order Date: NaT
+First Delivery Date: 2006-06-02 00:00:00
+Latest Delivery Date: 2006-08-08 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 2
+Unique Purchase Orders: 2
+Unique Shipment Numbers: 2
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: REINBOLD EXPORT IMPORT
+
+BASIC INFORMATION
+--------------------------------
+Countries: Haiti
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DAP, DDP, DDU
+Manufacturing Sites: ABBVIE (Abbott) Japan Co. Ltd., Alere Medical Co., Ltd., INVERNESS ANY, Inverness Japan
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Determine Complete HIV Kit, 100 Tests, HIV 1/2, Determine Kit without Lancets, Buffer or Caplillary Tubes, 100 Tests
+Brands: Determine
+Molecule/Test Types: HIV 1/2, Determine Complete HIV Kit, HIV 1/2, Determine Kit without Lancets, Buffer or Capillary Tubes, 100 Tests
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 11
+Total Products: 2
+Total Quantity Ordered: 10196
+Total Order Value (USD): 1246105.0
+Average Pack Price: 123.5
+Average Unit Price: 1.23
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Truck
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 1752.34
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -8.25
+On-Time Deliveries: 11
+Delayed Deliveries: 1
+On-Time Delivery Rate (%): 91.67
+Delivery Records Analyzed: 12
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-04-28 00:00:00
+Latest Purchase Order Date: 2013-02-12 00:00:00
+First Delivery Date: 2006-09-15 00:00:00
+Latest Delivery Date: 2013-04-12 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 12
+Unique Purchase Orders: 11
+Unique Shipment Numbers: 12
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: S. BUYS WHOLESALER
+
+BASIC INFORMATION
+--------------------------------
+Countries: South Africa
+Managed By: PMO - US, South Africa Field Office
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: ABBVIE (Abbott) France, ABBVIE (Abbott) Logis. UK, ABBVIE Ludwigshafen Germany, Aspen-OSD, Port Elizabeth, SA, Aurobindo Unit III, India, BI, Ingelheim, Germany, BMS Evansville, US, BMS Meymac, France, Boehringer Ing., Koropi, GR, Boehringer Ingelheim Roxane US, Bristol-Myers Squibb Anagni IT, Cipla, Goa, India, Cipla, Patalganga, India, GSK Aranda, GSK Cape Town Factory (South Africa), GSK Crawley, GSK Mississauga (Canada), GSK Ware (UK), GSK, U1, Poznan, Poland, Gilead(Nycomed) Oranienburg DE, Hetero Unit III Hyderabad IN, Janssen-Cilag, Latina, IT, MSD Midrand, J'burg, SA, MSD, Haarlem, NL, Mylan (formerly Matrix) Nashik, Roche Basel, Roche Madrid
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Abacavir 20mg/ml [Ziagen], oral solution, Bottle, 240 ml, Abacavir 20mg/ml, oral solution w/syringe, Bottle, 240 ml, Abacavir 20mg/ml, oral solution, Bottle, 240 ml, Abacavir 300mg [Ziagen], tablets, Blister 6 x 10 Tabs, Abacavir 300mg, tablets, 60 Tabs, Atazanavir 150mg [Reyataz], capsules, 60 Caps, Darunavir 300mg [Prezista], tablets, 120 Tabs, Didanosine 100mg [Videx],chewable tablets, 60 Tabs, Didanosine 250mg, delayed-release capsules, 30 Caps, Didanosine 25mg [Videx], chewable tablets, 60 Tabs, Didanosine 2g [Videx], powder for oral solution 10mg/ml, reconstitute to 200 ml, Didanosine 400mg, delayed-release capsules, 30 Caps, Didanosine 50mg [Videx], chewable tablets, 60 Tabs, Didanosine EC 250mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps, Didanosine EC 400mg [Videx EC], delayed-release capsules, Blister 3 x 10 Caps, Efavirenz 200mg [Stocrin/Sustiva], capsule, 90 Caps, Efavirenz 200mg, capsule, 90 Caps, Efavirenz 50mg [Stocrin/Sustiva], capsule, 30 Caps, Efavirenz 50mg, capsule, 30 Caps, Efavirenz 600mg [Stocrin/Sustiva], tablets, 30 Tabs, Efavirenz 600mg, tablets, 30 Tabs, Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg [Truvada], tablets, 30 Tabs, Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg, tablets, 30 Tabs, Etravirine 100mg [Intelence], tablets, 120 Tabs, Lamivudine 10mg/ml [Epivir], oral solution, Bottle, 240 ml, Lamivudine 10mg/ml, oral solution w/syringe, Bottle, 240 ml, Lamivudine 10mg/ml, oral solution, Bottle, 240 ml, Lamivudine 150mg [Epivir], tablets, 60 Tabs, Lamivudine 150mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Stavudine 150/200/30mg, tablets, 60 Tabs, Lamivudine/Zidovudine 150/300mg [Combivir], tablets, 60 Tabs, Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs, Lopinavir/Ritonavir 100/25mg [Aluvia], tablets, 60 Tabs, Lopinavir/Ritonavir 133.3/33.3mg [Kaletra], capsules, cool, 2 x 90 Caps, Lopinavir/Ritonavir 200/50mg [Aluvia], tablets, 120 Tabs, Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle 5 x 60 ml, Nevirapine 10mg/ml [Viramune], oral suspension, Bottle, 240 ml, Nevirapine 10mg/ml, oral suspension, Bottle, 240 ml, Nevirapine 200mg [Viramune], tablets, 60 Tabs, Nevirapine 200mg, tablets, 60 Tabs, Raltegravir 400mg [Isentress], tablets, 60 Tabs, Ritonavir 100mg [Norvir], capsules, cool, 84 Caps, Ritonavir 80mg/ml [Norvir], oral solution, cool, Bottle, 90 ml, Saquinavir 200mg [Invirase], capsules, 270 Caps, Stavudine 15mg [Zerit], capsules, 60 Caps, Stavudine 1mg/ml [Zerit], powder for oral solution, Bottle, 200 ml, Stavudine 1mg/ml, powder for oral solution, 200 ml, Stavudine 20mg [Zerit], capsules, 60 Caps, Stavudine 30mg [Zerit], capsules, 60 Caps, Stavudine 30mg, capsules, 60 Caps, Stavudine 40mg [Zerit], capsules, 60 Caps, Tenofovir Disoproxil Fumarate 300mg [Viread], tablets, 30 Tabs, Tenofovir Disoproxil Fumarate 300mg, tablets, 30 Tabs, Zidovudine 100mg [Retrovir], capsules, 100 Caps, Zidovudine 100mg, capsules, 100 Caps, Zidovudine 10mg/ml [Retrovir], oral solution, Bottle, 200 ml, Zidovudine 10mg/ml [Retrovir], solution for IV infusion injection, Vial 5 x 20 ml, Zidovudine 10mg/ml, oral solution, Bottle, 240 ml, Zidovudine 300mg [Retrovir], tablets, 60 Tabs, Zidovudine 300mg, tablets, 60 Tabs
+Brands: Aluvia, Combivir, Epivir, Generic, Intelence, Invirase, Isentress, Kaletra, Norvir, Prezista, Retrovir, Reyataz, Stocrin/Sustiva, Truvada, Videx, Videx EC, Viramune, Viread, Zerit, Ziagen
+Molecule/Test Types: Abacavir, Atazanavir, Darunavir, Didanosine, Didanosine EC, Efavirenz, Emtricitabine/Tenofovir Disoproxil Fumarate, Etravirine, Lamivudine, Lamivudine/Nevirapine/Stavudine, Lamivudine/Zidovudine, Lopinavir/Ritonavir, Nevirapine, Raltegravir, Ritonavir, Saquinavir, Stavudine, Tenofovir Disoproxil Fumarate, Zidovudine
+Dosages: 100/25mg, 100mg, 10mg/ml, 133.3/33.3mg, 150/200/30mg, 150/300mg, 150mg, 15mg, 1mg/ml, 200/300mg, 200/50mg, 200mg, 20mg, 20mg/ml, 250mg, 25mg, 2g, 300/200mg, 300mg, 30mg, 400mg, 40mg, 50mg, 600mg, 80/20mg/ml, 80mg/ml
+Dosage Forms: Capsule, Chewable/dispersible tablet, Delayed-release capsules, Delayed-release capsules - blister, Injection, Oral solution, Oral suspension, Powder for oral solution, Tablet, Tablet - FDC, Tablet - blister
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 137
+Total Products: 60
+Total Quantity Ordered: 792615
+Total Order Value (USD): 9891003.64
+Average Pack Price: 19.11
+Average Unit Price: 0.35
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Truck
+Total Freight Cost (USD): 8887.0
+Average Freight Cost (USD): 2962.33
+Total Insurance Cost (USD): 17711.44
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -28.68
+On-Time Deliveries: 704
+Delayed Deliveries: 11
+On-Time Delivery Rate (%): 98.46
+Delivery Records Analyzed: 715
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-02-20 00:00:00
+Latest Purchase Order Date: 2014-12-10 00:00:00
+First Delivery Date: 2008-02-29 00:00:00
+Latest Delivery Date: 2014-12-10 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 715
+Unique Purchase Orders: 137
+Unique Shipment Numbers: 194
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: SCMS from RDC
+
+BASIC INFORMATION
+--------------------------------
+Countries: Angola, Belize, Benin, Botswana, Burundi, Cameroon, Congo, DRC, Cote dIvoire, Dominican Republic, Ethiopia, Ghana, Guatemala, Guyana, Haiti, Kenya, Lebanon, Libya, Mozambique, Namibia, Nigeria, Pakistan, Rwanda, Senegal, Sierra Leone, South Sudan, Sudan, Swaziland, Tanzania, Togo, Uganda, Vietnam, Zambia, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: From RDC
+Vendor Incoterms: N/A
+Manufacturing Sites: ABBVIE (Abbott) France, ABBVIE (Abbott) Logis. UK, ABBVIE GmbH & Co.KG Wiesbaden, ABBVIE Ludwigshafen Germany, Alere Medical Co., Ltd., Aspen-OSD, Port Elizabeth, SA, Aurobindo Unit III, India, Aurobindo Unit VII, IN, Bio-Rad Laboratories, Chembio Diagnostics Sys. Inc., Cipla Ltd A-42 MIDC Mahar. IN, Cipla, Goa, India, Cipla, Kurkumbh, India, Cipla, Patalganga, India, Emcure Plot No.P-2, I.T-B.T. Park, Phase II, MIDC, Hinjwadi, Pune, India, GSK Crawley, GSK Ware (UK), Gilead(Nycomed) Oranienburg DE, Hetero Unit III Hyderabad IN, Hetero, Jadcherla, unit 5, IN, Inverness Japan, Inverness USA, MSD Elkton USA, MSD Manati, Puerto Rico, (USA), MSD Patheon, Canada, MSD South Granville Australia, MSD, Haarlem, NL, Macleods Daman Plant INDIA, Micro labs, Verna, Goa, India, Mylan (formerly Matrix) Nashik, Mylan,  H-12 & H-13, India, Pacific Biotech, Thailand, Premier Med. Corp Ltd. India, Ranbaxy per Shasun Pharma, Ranbaxy per Shasun Pharma Ltd, Ranbaxy, Paonta Shahib, India, Roche Basel, Roche Madrid, Standard Diagnostics, Korea, Strides, Bangalore, India., Trinity Biotech, Plc
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV, HRDT
+Product Subclassifications: Adult, HIV test, HIV test - Ancillary, Pediatric
+Products: #108853** HIV, Genie II HIV-1/HIV-2 Kit, 40 Tests, Abacavir 20mg/ml, [DON] oral solution, Bottle, 240 ml, Abacavir 20mg/ml, oral solution w/syringe, Bottle, 240 ml, Abacavir 20mg/ml, oral solution, Bottle, 240 ml, Abacavir 300mg, tablets, 60 Tabs, Abacavir/Lamivudine 60/30mg, dispersible tablets, 60 Tabs, Abacavir/Lamivudine 60/30mg, tablets, 30 Tabs, Abacavir/Lamivudine 60/30mg, tablets, 60 Tabs, Abacavir/Lamivudine 600/300mg, scored tablets, 30 Tabs, Abacavir/Lamivudine 600/300mg, tablets, 30 Tabs, Abacavir/Lamivudine/Zidovudine 300/150/300mg [Trizivir], tablets, 60 Tabs, Abacavir/Lamivudine/Zidovudine 300/150/300mg, tablets, 60 Tabs, Didanosine 100mg, chewable/dispersible tablets, 60 Tabs, Didanosine 125mg, delayed-release capsules, 30 Caps, Didanosine 200mg, [DON] delayed-release capsules, 30 Caps, Didanosine 200mg, chewable/dispersible tablets, 60 Tabs, Didanosine 200mg, delayed-release capsules, 30 Caps, Didanosine 250mg, delayed-release capsules, 30 Caps, Didanosine 400mg, delayed-release capsules, 30 Caps, Efavirenz 200mg [Stocrin/Sustiva], capsule, 90 Caps, Efavirenz 200mg, capsule, 90 Caps, Efavirenz 200mg, scored tablets, 90 Tabs, Efavirenz 30mg/ml [Stocrin/Sustiva], oral solution, Bottle, 180 ml, Efavirenz 50mg [Stocrin/Sustiva], capsule, 30 Caps, Efavirenz 50mg, capsule, 30 Caps, Efavirenz 600mg, tablets, 30 Tabs, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg [Atripla], tablets, 30 Tabs, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate 600/200/300mg, tablets, 30 Tabs, Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate 600/300/300mg, tablets, 30 Tabs, Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg [Truvada], tablets, 30 Tabs, Emtricitabine/Tenofovir Disoproxil Fumarate 200/300mg, tablets, 30 Tabs, HIV 1/2, Bioline 3.0 Kit, (no accessories), 30 Tests, HIV 1/2, Bioline 3.0 Kit, Lancets, Capillary pipets, Alcohol swabs included, 25 Tests, HIV 1/2, Capillus HIV Kit, 100 Tests, HIV 1/2, Clearview Complete Kit, 25 Tests, HIV 1/2, Determine Complete HIV Kit, 100 Tests, HIV 1/2, Determine HIV Kit, without Lancets, 100 Tests, HIV 1/2, OraQuick Advance HIV Rapid Antibody Kit, 100 Tests, HIV 1/2, Stat-Pak HIV, Kit, 20 Tests, HIV 1/2, Uni-Gold HIV Kit, 20 Tests, HIV 1/2/O, First Response HIV 1-2.0, v.3.0 Cards Kit, 30 Tests, HIV 2, New LAV Blot 2 HIV Kit, 18 Tests, HIV, Bioline HIV 1/2 3.0 Kit, [DON] 25 Tests, HIV, Lancet, Safety, for HIV Test kits, 100 Pcs, HIV, Pepti-LAV 1|2 (HIV-1|2 Ab differenciation, Immuno-Blot), Indinavir 400mg [Crixivan], capsules, 180 Caps, Lamivudine 10mg/ml, oral solution w/syringe, Bottle, 240 ml, Lamivudine 10mg/ml, oral solution, Bottle, 240 ml, Lamivudine 150mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Stavudine 150/200/30mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Stavudine 150/200/40mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Stavudine 30/50/6mg, dispersible tablets, 60 Tabs, Lamivudine/Nevirapine/Stavudine 60/100/12mg, dispersible tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 30/50/60mg, [DON] dispersible tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 30/50/60mg, dispersible tablets, 60 Tabs, Lamivudine/Stavudine 150/30mg, tablets, 30 Tabs, Lamivudine/Stavudine 150/30mg, tablets, 60 Tabs, Lamivudine/Stavudine 30/6mg, dispersible tablets, 60 Tabs, Lamivudine/Stavudine 60/12mg, dispersible tablets, 60 Tabs, Lamivudine/Tenofovir Disoproxil Fumarate 300/300mg, tablets, 30 Tabs, Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs, Lamivudine/Zidovudine 30/60mg, dispersible tablets, 60 Tabs, Lamivudine/Zidovudine 30/60mg, tablets, 60 Tabs, Lamivudine/Zidovudine+Abacavir 150/300+300mg, tablets, co-blister, 60+60 Tabs, Lamivudine/Zidovudine+Efavirenz 150/300mg+600mg, tablets, co-blister 60+30 Tabs, Lamivudine/Zidovudine+Nevirapine 150/300+200mg, tablets, co-blister, 60+60 Tabs, Lopinavir/Ritonavir 200/50mg [Aluvia], tablets, 120 Tabs, Lopinavir/Ritonavir 200/50mg, [DON] tablets, 120 Tabs, Lopinavir/Ritonavir 200/50mg, tablets, 120 Tabs, Lopinavir/Ritonavir 80/20mg/ml [Kaletra], oral solution, cool, Bottle 5 x 60 ml, Nelfinavir (as mesilate) 250mg [Viracept], tablets, 270 Tabs, Nevirapine 10mg/ml, oral suspension w/syringe, Bottle, 100 ml, Nevirapine 10mg/ml, oral suspension w/syringe, Bottle, 240 ml, Nevirapine 10mg/ml, oral suspension, Bottle, 240 ml, Nevirapine 200mg, tablets, 60 Tabs, Ritonavir 100mg [Norvir], capsules, cool, 4 x 84 Caps, Ritonavir 100mg [Norvir], capsules, cool, 84 Caps, Saquinavir 200mg [Invirase], capsules, 270 Caps, Stavudine 15mg, capsules, 60 Caps, Stavudine 1mg/ml, powder for oral solution w/syringe, 200 ml, Stavudine 1mg/ml, powder for oral solution, 200 ml, Stavudine 20mg, capsules, 60 Caps, Stavudine 30mg, capsules, 60 Caps, Stavudine 40mg, capsules, 60 Caps, Tenofovir Disoproxil Fumarate 300mg [Viread], tablets, 30 Tabs, Tenofovir Disoproxil Fumarate 300mg, tablets, 30 Tabs, Zidovudine 100mg [Retrovir], capsules, 100 Caps, Zidovudine 100mg, capsules, 100 Caps, Zidovudine 10mg/ml, oral solution w/syringe, Bottle, 240 ml, Zidovudine 10mg/ml, oral solution, Bottle, 240 ml, Zidovudine 300mg, tablets, 60 Tabs
+Brands: Aluvia, Atripla, Bioline, Capillus, Clearview, Crixivan, Determine, First Response, Generic, Genie, Invirase, Kaletra, LAV, Norvir, OraQuick, Pepti-LAV, Retrovir, Stat-Pak, Stocrin/Sustiva, Trizivir, Truvada, Uni-Gold, Viracept, Viread
+Molecule/Test Types: Abacavir, Abacavir/Lamivudine, Abacavir/Lamivudine/Zidovudine, Didanosine, Efavirenz, Efavirenz/Emtricitabine/Tenofovir Disoproxil Fumarate, Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate, Emtricitabine/Tenofovir Disoproxil Fumarate, HIV 1/2, Bioline 3.0 Kit (no accessories), HIV 1/2, Bioline 3.0 Kit, Lancets, Capillary pipets, Alcohol swabs included, HIV 1/2, Capillus HIV Kit, HIV 1/2, Clearview Complete Kit, HIV 1/2, Determine Complete HIV Kit, HIV 1/2, Determine HIV Kit, without Lancets, HIV 1/2, OraQuick Advance HIV Rapid Antibody Kit, HIV 1/2, Stat-Pak HIV, Kit, HIV 1/2, Uni-Gold HIV Kit, HIV 1/2/O, First Response HIV 1-2.0, v.3.0 Cards Kit, HIV 2, New LAV Blot 2 HIV Kit, HIV, Bioline HIV 1/2 3.0 Kit, HIV, Genie II HIV-1/HIV-2 Kit, HIV, Lancet, Safety, for HIV Test kits, 100 Pcs, HIV, Pepti-LAV 1|2 (HIV-1|2 Ab differenciation, Immuno-Blot), Indinavir, Lamivudine, Lamivudine/Nevirapine/Stavudine, Lamivudine/Nevirapine/Zidovudine, Lamivudine/Stavudine, Lamivudine/Tenofovir Disoproxil Fumarate, Lamivudine/Zidovudine, Lamivudine/Zidovudine+Abacavir, Lamivudine/Zidovudine+Efavirenz, Lamivudine/Zidovudine+Nevirapine, Lopinavir/Ritonavir, Nelfinavir (as mesilate), Nevirapine, Ritonavir, Saquinavir, Stavudine, Tenofovir Disoproxil Fumarate, Zidovudine
+Dosages: 100mg, 10mg/ml, 125mg, 150/200/30mg, 150/200/40mg, 150/300+200mg, 150/300+300mg, 150/300/200mg, 150/300mg, 150/300mg+600mg, 150/30mg, 150mg, 15mg, 1mg/ml, 200/300mg, 200/50mg, 200mg, 20mg, 20mg/ml, 250mg, 30/50/60mg, 30/50/6mg, 30/60mg, 30/6mg, 300/150/300mg, 300/200mg, 300/300mg, 300mg, 30mg, 30mg/ml, 400mg, 40mg, 50mg, 60/100/12mg, 60/12mg, 60/30mg, 600/200/300mg, 600/300/300mg, 600/300mg, 600mg, 80/20mg/ml
+Dosage Forms: Capsule, Chewable/dispersible tablet, Chewable/dispersible tablet - FDC, Delayed-release capsules, Oral solution, Oral suspension, Powder for oral solution, Tablet, Tablet - FDC, Tablet - FDC + co-blister, Test kit, Test kit - Ancillary
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 3417
+Total Products: 92
+Total Quantity Ordered: 134609946
+Total Order Value (USD): 1085372434.95
+Average Pack Price: 10.9
+Average Unit Price: 0.25
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Air Charter, Ocean, Truck
+Total Freight Cost (USD): 34854520.36
+Average Freight Cost (USD): 10875.05
+Total Insurance Cost (USD): 1583785.21
+Average Weight (KG): 4270.69
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): -8.28
+On-Time Deliveries: 4477
+Delayed Deliveries: 927
+On-Time Delivery Rate (%): 82.85
+Delivery Records Analyzed: 5404
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: NaT
+Latest Purchase Order Date: NaT
+First Delivery Date: 2006-07-13 00:00:00
+Latest Delivery Date: 2015-08-28 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 5404
+Unique Purchase Orders: 3417
+Unique Shipment Numbers: 3440
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: SETEMA LIMITED PLC
+
+BASIC INFORMATION
+--------------------------------
+Countries: Ethiopia
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: Chembio Diagnostics Sys. Inc.
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Stat-Pak HIV, Kit, 20 Tests
+Brands: Stat-Pak
+Molecule/Test Types: HIV 1/2, Stat-Pak HIV, Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 81
+Total Order Value (USD): 3798.09
+Average Pack Price: 46.89
+Average Unit Price: 2.34
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 6.08
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-04-28 00:00:00
+Latest Purchase Order Date: 2008-04-28 00:00:00
+First Delivery Date: 2008-07-01 00:00:00
+Latest Delivery Date: 2008-07-01 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: SHANGHAI KEHUA BIOENGINEERING CO.,LTD.  (KHB)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Botswana, Burundi, Ethiopia, Haiti, Kenya, Rwanda
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: KHB Test Kit Facility, Shanghai China
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, SKB Colloidal Gold, Diagnostic Kit Set, (includes lancet, transfer pipette & alcohol prep pad), 50 Tests, HIV 1/2, SKB Colloidal Gold, Diagnostic Kit, Antibody, 50 Tests
+Brands: Colloidal Gold
+Molecule/Test Types: HIV 1/2, Colloidal Gold, Diagnostic Kit Set (includes lancet, transfer pipette & alcohol prep pad), HIV 1/2, Colloidal Gold, Diagnostic Kit, Antibody
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 46
+Total Products: 2
+Total Quantity Ordered: 299879
+Total Order Value (USD): 7325764.5
+Average Pack Price: 24.09
+Average Unit Price: 24.09
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 2383953.19
+Average Freight Cost (USD): 34056.47
+Total Insurance Cost (USD): 10207.48
+Average Weight (KG): 2994.36
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 1.06
+On-Time Deliveries: 68
+Delayed Deliveries: 2
+On-Time Delivery Rate (%): 97.14
+Delivery Records Analyzed: 70
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-02-29 00:00:00
+Latest Purchase Order Date: 2015-03-17 00:00:00
+First Delivery Date: 2008-04-17 00:00:00
+Latest Delivery Date: 2015-04-28 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 70
+Unique Purchase Orders: 46
+Unique Shipment Numbers: 70
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: STRIDES ARCOLAB LIMITED
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cameroon, Congo, DRC, Ethiopia, Ghana, Haiti, Mozambique, South Africa, Tanzania, Uganda, Vietnam, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP, EXW
+Manufacturing Sites: Strides, Bangalore, India.
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult, Pediatric
+Products: Efavirenz 200mg, capsule, 90 Caps, Efavirenz 200mg, scored tablets, 90 Tabs, Efavirenz 600mg, tablets, 30 Tabs, Lamivudine 150mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Stavudine 150/200/30mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 150/200/300mg, tablets, 60 Tabs, Lamivudine/Nevirapine/Zidovudine 30/50/60mg, dispersible tablets, 60 Tabs, Lamivudine/Stavudine 150/30mg, tablets, 60 Tabs, Nevirapine 200mg, tablets, 60 Tabs, Stavudine 30mg, capsules, 60 Caps
+Brands: Generic
+Molecule/Test Types: Efavirenz, Lamivudine, Lamivudine/Nevirapine/Stavudine, Lamivudine/Nevirapine/Zidovudine, Lamivudine/Stavudine, Nevirapine, Stavudine
+Dosages: 150/200/30mg, 150/300/200mg, 150/30mg, 150mg, 200mg, 30/50/60mg, 30mg, 600mg
+Dosage Forms: Capsule, Chewable/dispersible tablet - FDC, Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 70
+Total Products: 10
+Total Quantity Ordered: 7985106
+Total Order Value (USD): 22485465.06
+Average Pack Price: 3.75
+Average Unit Price: 0.07
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Air Charter, Ocean
+Total Freight Cost (USD): 1032868.04
+Average Freight Cost (USD): 12595.95
+Total Insurance Cost (USD): 39194.88
+Average Weight (KG): 4792.73
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.98
+On-Time Deliveries: 89
+Delayed Deliveries: 4
+On-Time Delivery Rate (%): 95.7
+Delivery Records Analyzed: 93
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-11-15 00:00:00
+Latest Purchase Order Date: 2015-07-28 00:00:00
+First Delivery Date: 2007-01-02 00:00:00
+Latest Delivery Date: 2015-08-28 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 93
+Unique Purchase Orders: 70
+Unique Shipment Numbers: 85
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: SUB-SAHARAN BIOMEDICAL P.L.C.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Ethiopia
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIP
+Manufacturing Sites: Inverness Japan
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Determine Complete HIV Kit, 100 Tests
+Brands: Determine
+Molecule/Test Types: HIV 1/2, Determine Complete HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 805
+Total Order Value (USD): 62967.1
+Average Pack Price: 78.22
+Average Unit Price: 0.78
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 100.75
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-02-20 00:00:00
+Latest Purchase Order Date: 2008-02-20 00:00:00
+First Delivery Date: 2008-02-27 00:00:00
+Latest Delivery Date: 2008-02-27 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: SUN PHARMACEUTICAL INDUSTRIES LTD (RANBAXY LABORATORIES LIMITED)
+
+BASIC INFORMATION
+--------------------------------
+Countries: Cameroon, Uganda, Vietnam
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Ranbaxy per Shasun Pharma Ltd, Ranbaxy, Paonta Shahib, India
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Adult
+Products: Lamivudine 150mg, tablets, 60 Tabs, Lamivudine/Tenofovir Disoproxil Fumarate 300/300mg, tablets, 30 Tabs, Zidovudine 300mg, tablets, 60 Tabs
+Brands: Generic
+Molecule/Test Types: Lamivudine, Lamivudine/Tenofovir Disoproxil Fumarate, Zidovudine
+Dosages: 150mg, 300/300mg, 300mg
+Dosage Forms: Tablet, Tablet - FDC
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 7
+Total Products: 3
+Total Quantity Ordered: 179909
+Total Order Value (USD): 690333.55
+Average Pack Price: 6.23
+Average Unit Price: 0.11
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 93060.37
+Average Freight Cost (USD): 11632.55
+Total Insurance Cost (USD): 254.07
+Average Weight (KG): 1349.62
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.33
+On-Time Deliveries: 8
+Delayed Deliveries: 1
+On-Time Delivery Rate (%): 88.89
+Delivery Records Analyzed: 9
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-11-14 00:00:00
+Latest Purchase Order Date: 2013-09-25 00:00:00
+First Delivery Date: 2006-09-01 00:00:00
+Latest Delivery Date: 2013-11-14 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 9
+Unique Purchase Orders: 7
+Unique Shipment Numbers: 8
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: SWORDS LABORATORIES
+
+BASIC INFORMATION
+--------------------------------
+Countries: Rwanda
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: FCA
+Manufacturing Sites: BMS Evansville, US, Bristol-Myers Squibb Anagni IT
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Pediatric
+Products: Atazanavir 150mg [Reyataz], capsules, 60 Caps, Atazanavir 200mg [Reyataz], capsules, 60 Caps
+Brands: Reyataz
+Molecule/Test Types: Atazanavir
+Dosages: 150mg, 200mg
+Dosage Forms: Capsule
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 3
+Total Products: 2
+Total Quantity Ordered: 1678
+Total Order Value (USD): 67266.72
+Average Pack Price: 38.36
+Average Unit Price: 0.64
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 2494.72
+Average Freight Cost (USD): 831.57
+Total Insurance Cost (USD): 71.97
+Average Weight (KG): 120.67
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 3
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 3
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2014-12-12 00:00:00
+Latest Purchase Order Date: 2015-02-23 00:00:00
+First Delivery Date: 2015-04-27 00:00:00
+Latest Delivery Date: 2015-05-12 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 3
+Unique Purchase Orders: 3
+Unique Shipment Numbers: 3
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: SYSMEX AMERICA INC
+
+BASIC INFORMATION
+--------------------------------
+Countries: Haiti
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: FCA
+Manufacturing Sites: ABBVIE Ludwigshafen Germany
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ARV
+Product Subclassifications: Pediatric
+Products: Lopinavir/Ritonavir 100/25mg [Aluvia], tablets, 60 Tabs
+Brands: Generic
+Molecule/Test Types: Lopinavir/Ritonavir
+Dosages: 100/25mg
+Dosage Forms: Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 216
+Total Order Value (USD): 1596.24
+Average Pack Price: 7.39
+Average Unit Price: 0.12
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 4059.85
+Average Freight Cost (USD): 4059.85
+Total Insurance Cost (USD): 2.24
+Average Weight (KG): 24.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2012-06-12 00:00:00
+Latest Purchase Order Date: 2012-06-12 00:00:00
+First Delivery Date: 2012-08-08 00:00:00
+Latest Delivery Date: 2012-08-08 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: Standard Diagnostics, Inc.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Benin, Botswana, Cote dIvoire, Dominican Republic, Haiti, Kenya, Liberia, Rwanda, Sierra Leone, Sudan, Tanzania, Zambia, Zimbabwe
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Alere Medical Co., Ltd., Standard Diagnostics, Korea
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT, MRDT
+Product Subclassifications: HIV test, HIV test - Ancillary, Malaria
+Products: Chase Buffer, Determine, 100 Tests, 2.5ml x 1 Vial, HIV 1/2, Bioline 3.0 Diluent, 25 Tests, Bottle x 5 ml, HIV 1/2, Bioline 3.0 Kit, (no accessories), 30 Tests, HIV 1/2, Bioline 3.0 Kit, 100 Tests, HIV 1/2, Bioline 3.0 Kit, Lancets, Capillary pipets, Alcohol swabs included, 25 Tests, HIV 1/2, Determine Complete HIV Kit, 100 Tests, Malaria Antigen P.f , HRP2, Kit, 25 Tests
+Brands: Bioline, Determine, Generic
+Molecule/Test Types: Chase Buffer, Determine, 100 Tests, 2.5ml x 1 Vial, HIV 1/2, Bioline 3.0 Diluent, 25 Tests, HIV 1/2, Bioline 3.0 Kit, HIV 1/2, Bioline 3.0 Kit (no accessories), HIV 1/2, Bioline 3.0 Kit, Lancets, Capillary pipets, Alcohol swabs included, HIV 1/2, Determine Complete HIV Kit, Malaria Antigen P.f , HRP2, Kit
+Dosages: N/A
+Dosage Forms: Test kit, Test kit - Ancillary
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 80
+Total Products: 7
+Total Quantity Ordered: 441291
+Total Order Value (USD): 8887045.9
+Average Pack Price: 19.77
+Average Unit Price: 0.73
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 1291839.63
+Average Freight Cost (USD): 13890.75
+Total Insurance Cost (USD): 15175.51
+Average Weight (KG): 1553.91
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.26
+On-Time Deliveries: 94
+Delayed Deliveries: 4
+On-Time Delivery Rate (%): 95.92
+Delivery Records Analyzed: 98
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2007-08-15 00:00:00
+Latest Purchase Order Date: 2015-04-20 00:00:00
+First Delivery Date: 2006-05-02 00:00:00
+Latest Delivery Date: 2015-05-06 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 98
+Unique Purchase Orders: 80
+Unique Shipment Numbers: 95
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: THE MEDICAL EXPORT GROUP BV
+
+BASIC INFORMATION
+--------------------------------
+Countries: Haiti
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Micro Labs, Hosur, India
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: ANTM
+Product Subclassifications: Malaria
+Products: Chloroquine 150mg base (as phosphate), tablets, 1000 Tabs
+Brands: Generic
+Molecule/Test Types: Chloroquine base (as phosphate)
+Dosages: 150mg
+Dosage Forms: Tablet
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 1
+Total Quantity Ordered: 11000
+Total Order Value (USD): 100540.0
+Average Pack Price: 9.14
+Average Unit Price: 0.01
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 37744.27
+Average Freight Cost (USD): 37744.27
+Total Insurance Cost (USD): 140.96
+Average Weight (KG): 5051.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 1
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 1
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2012-01-05 00:00:00
+Latest Purchase Order Date: 2012-01-05 00:00:00
+First Delivery Date: 2012-05-10 00:00:00
+Latest Delivery Date: 2012-05-10 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 1
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: TURE PHARMACEUTICALS & MEDICAL SUPPLIES P.L.C.
+
+BASIC INFORMATION
+--------------------------------
+Countries: Ethiopia
+Managed By: Ethiopia Field Office, PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: Trinity Biotech, Plc
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test
+Products: HIV 1/2, Capillus HIV Kit, 100 Tests, HIV 1/2, Uni-Gold HIV Kit, 20 Tests
+Brands: Capillus, Uni-Gold
+Molecule/Test Types: HIV 1/2, Capillus HIV Kit, HIV 1/2, Uni-Gold HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 3
+Total Products: 2
+Total Quantity Ordered: 86
+Total Order Value (USD): 14531.11
+Average Pack Price: 104.61
+Average Unit Price: 2.39
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Truck
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 23.5
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 3
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 3
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2008-02-29 00:00:00
+Latest Purchase Order Date: 2010-03-04 00:00:00
+First Delivery Date: 2008-03-11 00:00:00
+Latest Delivery Date: 2010-03-25 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 3
+Unique Purchase Orders: 3
+Unique Shipment Numbers: 3
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: Trinity Biotech, Plc
+
+BASIC INFORMATION
+--------------------------------
+Countries: Angola, Botswana, Congo, DRC, Dominican Republic, Ethiopia, Guyana, Haiti, Kenya, Lesotho, Liberia, Malawi, Mozambique, Namibia, Nigeria, Rwanda, Sierra Leone, South Sudan, Sudan, Swaziland, Tanzania, Uganda, Zambia
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: EXW
+Manufacturing Sites: Not Applicable, Trinity Biotech, Plc
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test, HIV test - Ancillary
+Products: #109436**HIV 1, Uni-Gold Recombigen HIV Control, Vial 2 x 0.5 ml, HIV 1/2, Capillus HIV Kit, 100 Tests, HIV 1/2, Uni-Gold HIV Kit, 20 Tests
+Brands: Capillus, Uni-Gold
+Molecule/Test Types: HIV 1, Uni-Gold Recombigen HIV Control, Vial 2 x 0.5 ml, HIV 1/2, Capillus HIV Kit, HIV 1/2, Uni-Gold HIV Kit
+Dosages: N/A
+Dosage Forms: Test kit, Test kit - Ancillary
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 284
+Total Products: 3
+Total Quantity Ordered: 637212
+Total Order Value (USD): 20769341.25
+Average Pack Price: 39.8
+Average Unit Price: 1.74
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air, Ocean
+Total Freight Cost (USD): 2321168.85
+Average Freight Cost (USD): 8628.88
+Total Insurance Cost (USD): 31054.14
+Average Weight (KG): 784.51
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.08
+On-Time Deliveries: 355
+Delayed Deliveries: 1
+On-Time Delivery Rate (%): 99.72
+Delivery Records Analyzed: 356
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2006-12-29 00:00:00
+Latest Purchase Order Date: 2015-07-17 00:00:00
+First Delivery Date: 2006-10-09 00:00:00
+Latest Delivery Date: 2015-08-28 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 356
+Unique Purchase Orders: 284
+Unique Shipment Numbers: 285
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: WAGENIA
+
+BASIC INFORMATION
+--------------------------------
+Countries: Congo, DRC
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: DDP
+Manufacturing Sites: Alere Medical Co., Ltd.
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: HRDT
+Product Subclassifications: HIV test, HIV test - Ancillary
+Products: Chase Buffer, Determine, 100 Tests, 2.5ml x 1 Vial, HIV 1/2, Determine Kit without Lancets, Buffer or Caplillary Tubes, 100 Tests
+Brands: Determine
+Molecule/Test Types: Chase Buffer, Determine, 100 Tests, 2.5ml x 1 Vial, HIV 1/2, Determine Kit without Lancets, Buffer or Capillary Tubes, 100 Tests
+Dosages: N/A
+Dosage Forms: Test kit, Test kit - Ancillary
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 1
+Total Products: 2
+Total Quantity Ordered: 5000
+Total Order Value (USD): 306750.0
+Average Pack Price: 61.35
+Average Unit Price: 4.33
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Truck
+Total Freight Cost (USD): 0.0
+Average Freight Cost (USD): N/A
+Total Insurance Cost (USD): 315.34
+Average Weight (KG): N/A
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 2
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 2
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2014-01-30 00:00:00
+Latest Purchase Order Date: 2014-01-30 00:00:00
+First Delivery Date: 2014-04-07 00:00:00
+Latest Delivery Date: 2014-04-07 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 2
+Unique Purchase Orders: 1
+Unique Shipment Numbers: 1
+
+
+========================================
+
+
+SUPPLIER PROFILE
+================================
+
+Supplier Name: ZEPHYR BIOMEDICALS
+
+BASIC INFORMATION
+--------------------------------
+Countries: Guyana
+Managed By: PMO - US
+Fulfillment Method: Direct Drop
+Vendor Incoterms: CIF, CIP, EXW
+Manufacturing Sites: Not Applicable
+
+PRODUCT INFORMATION
+--------------------------------
+Product Groups: MRDT
+Product Subclassifications: Malaria
+Products: Malaria Paramax-3 Kit, 25 Tests
+Brands: Paramax
+Molecule/Test Types: Malaria Paramax-3 Kit
+Dosages: N/A
+Dosage Forms: Test kit
+
+PRODUCT AND ORDER PERFORMANCE
+--------------------------------
+Total Orders: 5
+Total Products: 1
+Total Quantity Ordered: 812
+Total Order Value (USD): 30450.0
+Average Pack Price: 37.5
+Average Unit Price: 1.5
+
+SHIPPING INFORMATION
+--------------------------------
+Shipment Modes: Air
+Total Freight Cost (USD): 1014.52
+Average Freight Cost (USD): 338.17
+Total Insurance Cost (USD): 53.1
+Average Weight (KG): 71.0
+
+DELIVERY PERFORMANCE
+--------------------------------
+Average Delivery Delay (Days): 0.0
+On-Time Deliveries: 5
+Delayed Deliveries: 0
+On-Time Delivery Rate (%): 100.0
+Delivery Records Analyzed: 5
+
+DATE INFORMATION
+--------------------------------
+First Purchase Order Date: 2007-10-02 00:00:00
+Latest Purchase Order Date: 2008-11-19 00:00:00
+First Delivery Date: 2007-11-07 00:00:00
+Latest Delivery Date: 2009-03-06 00:00:00
+
+SUPPLIER SUMMARY
+--------------------------------
+Total Records: 5
+Unique Purchase Orders: 5
+Unique Shipment Numbers: 5
